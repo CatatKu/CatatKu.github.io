@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>XLOOKUP &#8211; CatatKu</title>
+	<atom:link href="https://catatku.github.io/tag/xlookup/feed/" rel="self" type="application/rss+xml" />
+	<link>https://catatku.github.io/</link>
+	<description>Akuntansi Dalam Praktik</description>
+	<lastBuildDate>Wed, 09 Dec 2026 06:35:49 +0000</lastBuildDate>
+	<language>id</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://catatku.github.io/wp-content/uploads/2026/11/6305225820229800938-removebg-preview.png</url>
+	<title>XLOOKUP &#8211; CatatKu</title>
+	<link>https://catatku.github.io/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>VLOOKUP dan XLOOKUP: Trik Membuat Faktur Otomatis</title>
+		<link>https://catatku.github.io/vlookup-dan-xlookup-trik-membuat-faktur-otomatis/</link>
+					<comments>https://catatku.github.io/vlookup-dan-xlookup-trik-membuat-faktur-otomatis/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 06:33:39 +0000</pubDate>
+				<category><![CDATA[Tips & Trik]]></category>
+		<category><![CDATA[daftar harga]]></category>
+		<category><![CDATA[faktur Excel]]></category>
+		<category><![CDATA[tips Excel]]></category>
+		<category><![CDATA[VLOOKUP]]></category>
+		<category><![CDATA[XLOOKUP]]></category>
+		<guid isPermaLink="false">http://localhost/akuntansikita/wordpress-7.0.4-id_ID/?p=347</guid>
+
+					<description><![CDATA[Buat faktur otomatis dengan VLOOKUP dan XLOOKUP di Excel: daftarbarang, rumus harga, penanganan error, dan contoh.]]></description>
+										<content:encoded><![CDATA[
+
+<p class="wp-block-paragraph">Mengetik nama dan harga barang satu per satu pada setiap faktur membuang waktu. Satu salah ketik saja bisa membuat tagihan keliru.</p>
+
+
+
+<p class="wp-block-paragraph">Fungsi <strong>VLOOKUP</strong> dan XLOOKUP dapat mengambil data secara otomatis. Artikel ini mengajarkan cara menyiapkan daftar barang, menulis rumus, dan menangani error.</p>
+
+
+
+<h2 class="wp-block-heading">Pengertian dan Konsep Dasar</h2>
+
+
+
+<p class="wp-block-paragraph">VLOOKUP mencari nilai di kolom pertama sebuah rentang, lalu mengambil data dari kolom lain pada baris yang sama.</p>
+
+
+
+<p class="wp-block-paragraph">XLOOKUP merupakan fungsi yang lebih fleksibel. Ia dapat mengambil data di kiri maupun kanan kolom pencarian.</p>
+
+
+
+<p class="wp-block-paragraph">XLOOKUP tersedia di Microsoft 365 dan Excel 2021 ke atas. Untuk versi lebih lama, gunakan VLOOKUP atau gabungan INDEX dan MATCH.</p>
+
+
+
+<p class="wp-block-paragraph">Faktur otomatis hanya alat bantu. Pencatatan penjualan tetap perlu mengikuti dasar akrual bila Anda menyusun laporan sesuai SAK EMKM.</p>
+
+
+
+<h2 class="wp-block-heading">Komponen dan Rumus Penting</h2>
+
+
+
+<p class="wp-block-paragraph">Siapkan:</p>
+
+
+
+<ol class="wp-block-list">
+<li>Lembar daftar barang.</li>
+
+
+
+<li>Kode unik.</li>
+
+
+
+<li>Lembar faktur.</li>
+
+
+
+<li>Kolom jumlah.</li>
+
+
+
+<li>Total tagihan.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Rumus dasar:</p>
+
+
+
+<ul class="wp-block-list">
+<li><code>=VLOOKUP(A2;Barang!$A$2:$C$4;2;FALSE)</code></li>
+
+
+
+<li><code>=VLOOKUP(A2;Barang!$A$2:$C$4;3;FALSE)</code></li>
+
+
+
+<li><code>=XLOOKUP(A2;Barang!$A$2:$A$4;Barang!$C$2:$C$4;"Kode tidak ada")</code></li>
+
+
+
+<li><strong>Subtotal</strong> = Jumlah × Harga</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Argumen FALSE meminta pencocokan persis. Sesuaikan titik koma atau koma dengan perangkat.</p>
+
+
+
+<h2 class="wp-block-heading">Contoh Kasus: Toko Alat Tulis</h2>
+
+
+
+<h3 class="wp-block-heading">Lembar Barang</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Kode</th><th>Nama Barang</th><th class="has-text-align-right" data-align="right">Harga (Rp)</th></tr></thead><tbody><tr><td>BRG01</td><td>Buku tulis</td><td class="has-text-align-right" data-align="right">5.000</td></tr><tr><td>BRG02</td><td>Pulpen</td><td class="has-text-align-right" data-align="right">3.000</td></tr><tr><td>BRG03</td><td>Map</td><td class="has-text-align-right" data-align="right">4.000</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Lembar ini diberi nama <code>Barang</code> dan data berada pada A2 sampai C4.</p>
+
+
+
+<h3 class="wp-block-heading">Lembar Faktur</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Kode</th><th>Nama</th><th class="has-text-align-right" data-align="right">Jumlah</th><th class="has-text-align-right" data-align="right">Harga (Rp)</th><th class="has-text-align-right" data-align="right">Subtotal (Rp)</th></tr></thead><tbody><tr><td>BRG01</td><td>Buku tulis</td><td class="has-text-align-right" data-align="right">10</td><td class="has-text-align-right" data-align="right">5.000</td><td class="has-text-align-right" data-align="right">50.000</td></tr><tr><td>BRG02</td><td>Pulpen</td><td class="has-text-align-right" data-align="right">5</td><td class="has-text-align-right" data-align="right">3.000</td><td class="has-text-align-right" data-align="right">15.000</td></tr><tr><td>BRG03</td><td>Map</td><td class="has-text-align-right" data-align="right">3</td><td class="has-text-align-right" data-align="right">4.000</td><td class="has-text-align-right" data-align="right">12.000</td></tr><tr><td><strong>Total</strong></td><td></td><td class="has-text-align-right" data-align="right"></td><td class="has-text-align-right" data-align="right"></td><td class="has-text-align-right" data-align="right"><strong>77.000</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Kolom Kode berada di A, Nama di B, Jumlah di C, Harga di D, dan Subtotal di E.</p>
+
+
+
+<p class="wp-block-paragraph">[Sisipkan Gambar: tangkapan layar lembar faktur dengan rumus pencarian pada kolom nama dan harga]</p>
+
+
+
+<h3 class="wp-block-heading">Menulis Rumus VLOOKUP</h3>
+
+
+
+<p class="wp-block-paragraph">Pada B2 gunakan:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=VLOOKUP(A2;Barang!$A$2:$C$4;2;FALSE)</code></p>
+
+
+
+<p class="wp-block-paragraph">Angka 2 menunjukkan kolom kedua dalam rentang, yaitu nama.</p>
+
+
+
+<p class="wp-block-paragraph">Pada D2 ganti nomor kolom menjadi 3 untuk harga.</p>
+
+
+
+<p class="wp-block-paragraph">Tanda dolar mengunci rentang saat rumus disalin.</p>
+
+
+
+<p class="wp-block-paragraph">Pada E2 gunakan <code>=C2*D2</code>, lalu total dengan <code>=SUM(E2:E4)</code>.</p>
+
+
+
+<h3 class="wp-block-heading">Menulis Rumus XLOOKUP</h3>
+
+
+
+<p class="wp-block-paragraph">Untuk nama:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=XLOOKUP(A2;Barang!$A$2:$A$4;Barang!$B$2:$B$4;"Kode tidak ada")</code></p>
+
+
+
+<p class="wp-block-paragraph">Untuk harga:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=XLOOKUP(A2;Barang!$A$2:$A$4;Barang!$C$2:$C$4;"Kode tidak ada")</code></p>
+
+
+
+<p class="wp-block-paragraph">Jika kode tidak ditemukan, muncul pesan yang mudah dipahami.</p>
+
+
+
+<h3 class="wp-block-heading">Perbandingan Singkat</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Aspek</th><th>VLOOKUP</th><th>XLOOKUP</th></tr></thead><tbody><tr><td>Arah ambil data</td><td>Ke kanan</td><td>Kiri atau kanan</td></tr><tr><td>Pencocokan bawaan</td><td>Perkiraan</td><td>Persis</td></tr><tr><td>Pesan tidak ditemukan</td><td>Perlu fungsi tambahan</td><td>Sudah tersedia</td></tr><tr><td>Versi</td><td>Luas</td><td>Lebih baru</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Pada VLOOKUP, jangan lupa FALSE.</p>
+
+
+
+<h3 class="wp-block-heading">Mencegah Baris Kosong Menampilkan Error</h3>
+
+
+
+<p class="wp-block-paragraph">Gunakan:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=IF(A2="";"";VLOOKUP(A2;Barang!$A$2:$C$4;2;FALSE))</code></p>
+
+
+
+<p class="wp-block-paragraph">Untuk subtotal:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=IF(OR(A2="";C2="");"";C2*D2)</code></p>
+
+
+
+<p class="wp-block-paragraph">Rumus ini membuat faktur terlihat rapi sebelum diisi.</p>
+
+
+
+<h3 class="wp-block-heading">Membuat Dropdown Kode</h3>
+
+
+
+<p class="wp-block-paragraph">Pilih kolom kode, buka <strong>Data &gt; Data Validation</strong>, lalu pilih List.</p>
+
+
+
+<p class="wp-block-paragraph">Arahkan ke daftar kode barang. Pengguna cukup memilih dan tidak perlu mengetik.</p>
+
+
+
+<p class="wp-block-paragraph">Pastikan setiap kode hanya muncul sekali. Bila ganda, fungsi pencarian biasanya mengambil kecocokan pertama.</p>
+
+
+
+<h3 class="wp-block-heading">Memperbesar Daftar Barang</h3>
+
+
+
+<p class="wp-block-paragraph">Rentang tetap A2:C4 tidak otomatis mencakup barang baru. Ubah daftar menjadi Excel Table atau perluas rentang.</p>
+
+
+
+<p class="wp-block-paragraph">Setelah menambah barang, uji satu faktur untuk memastikan data terbaca.</p>
+
+
+
+<h3 class="wp-block-heading">Masalah Perubahan Harga</h3>
+
+
+
+<p class="wp-block-paragraph">Faktur lama bisa ikut berubah bila rumus mengambil harga terbaru. Ini berbahaya untuk arsip.</p>
+
+
+
+<p class="wp-block-paragraph">Simpan faktur final sebagai PDF atau salin harga sebagai nilai setelah disetujui. Anda juga bisa memakai sistem yang menyimpan harga saat transaksi.</p>
+
+
+
+<p class="wp-block-paragraph">Jangan mengubah faktur yang sudah dikirim tanpa jejak. Terbitkan koreksi sesuai prosedur.</p>
+
+
+
+<h3 class="wp-block-heading">Memeriksa Error</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Gejala</th><th>Kemungkinan Penyebab</th></tr></thead><tbody><tr><td>#N/A</td><td>Kode tidak ditemukan atau ada spasi</td></tr><tr><td>#REF!</td><td>Nomor kolom di luar rentang</td></tr><tr><td>#NAME?</td><td>Fungsi tidak dikenal atau salah eja</td></tr><tr><td>Harga salah</td><td>Memakai pencocokan perkiraan</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Fungsi TRIM dapat membantu menghapus spasi tambahan pada data sumber.</p>
+
+
+
+<h3 class="wp-block-heading">Informasi pada Faktur</h3>
+
+
+
+<p class="wp-block-paragraph">Lengkapi dengan nama usaha, nomor unik, tanggal, pelanggan, termin, dan cara bayar.</p>
+
+
+
+<p class="wp-block-paragraph">Tambahkan potongan atau pajak hanya bila berlaku. Dokumen perpajakan resmi memiliki ketentuan tersendiri, jadi faktur sederhana dari Excel belum tentu memenuhi syaratnya.</p>
+
+
+
+<p class="wp-block-paragraph">Beri nomor berurutan untuk mencegah duplikasi.</p>
+
+
+
+<h3 class="wp-block-heading">Menghubungkan ke Rekap</h3>
+
+
+
+<p class="wp-block-paragraph">Setelah faktur final, masukkan nomor, tanggal, pelanggan, dan total ke daftar penjualan.</p>
+
+
+
+<p class="wp-block-paragraph">Dari daftar tersebut Anda bisa membuat PivotTable dan memantau piutang.</p>
+
+
+
+<p class="wp-block-paragraph">Jika pembayaran belum diterima, tandai status belum lunas.</p>
+
+
+
+<h3 class="wp-block-heading">Mengamankan File</h3>
+
+
+
+<p class="wp-block-paragraph">Kunci sel rumus dan lembar harga dari perubahan tidak sengaja. Berikan akses ubah harga hanya kepada penanggung jawab.</p>
+
+
+
+<p class="wp-block-paragraph">Penguncian lembar bukan pengamanan sempurna. Tetap lindungi file dan akun.</p>
+
+
+
+<p class="wp-block-paragraph">Buat cadangan sebelum mengubah daftar barang.</p>
+
+
+
+<h3 class="wp-block-heading">Menguji Sebelum Dipakai</h3>
+
+
+
+<p class="wp-block-paragraph">Coba kode benar, kode salah, jumlah nol, dan baris kosong. Hitung contoh dengan kalkulator.</p>
+
+
+
+<p class="wp-block-paragraph">Minta karyawan mencoba tanpa dipandu. Kebingungan mereka menunjukkan bagian yang perlu diberi label.</p>
+
+
+
+<h3 class="wp-block-heading">Alternatif INDEX dan MATCH</h3>
+
+
+
+<p class="wp-block-paragraph">Pada versi lama, gunakan:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=INDEX(Barang!$C$2:$C$4;MATCH(A2;Barang!$A$2:$A$4;0))</code></p>
+
+
+
+<p class="wp-block-paragraph">Angka 0 pada MATCH meminta kecocokan persis. Gabungan ini juga bisa mengambil data di sebelah kiri.</p>
+
+
+
+<h3 class="wp-block-heading">Memilih Fungsi yang Tepat</h3>
+
+
+
+<p class="wp-block-paragraph">Pertimbangkan versi Excel semua pengguna. File berisi XLOOKUP mungkin tidak berjalan pada komputer rekan yang memakai versi lama.</p>
+
+
+
+<p class="wp-block-paragraph">Bila tim memakai berbagai versi, VLOOKUP atau INDEX-MATCH bisa menjadi pilihan lebih aman. Tulis catatan singkat pada lembar petunjuk agar penerus memahami rumus yang digunakan.</p>
+
+
+
+<h3 class="wp-block-heading">Menambahkan Diskon Berjenjang</h3>
+
+
+
+<p class="wp-block-paragraph">Anda bisa memberi diskon berdasarkan total. Misalkan total berada di E5 dan diskon 5% berlaku mulai Rp100.000.</p>
+
+
+
+<p class="wp-block-paragraph">Gunakan <code>=IF(E5&gt;=100000;E5*5%;0)</code>. Total akhir adalah E5 dikurangi hasil rumus tersebut.</p>
+
+
+
+<p class="wp-block-paragraph">Untuk faktur contoh Rp77.000, diskonnya nol. Jika total Rp120.000, diskonnya Rp6.000 dan tagihan menjadi Rp114.000.</p>
+
+
+
+<p class="wp-block-paragraph">Tulis syarat diskon pada faktur agar pelanggan memahami dasar perhitungan. Simpan aturan di sel tersendiri bila batasnya sering berubah.</p>
+
+
+
+<p class="wp-block-paragraph">Cara ini mengurangi kebutuhan mengedit rumus secara langsung.</p>
+
+
+
+<h3 class="wp-block-heading">Menulis Lembar Petunjuk</h3>
+
+
+
+<p class="wp-block-paragraph">Tambahkan satu lembar berisi urutan pengisian: pilih kode, masukkan jumlah, periksa total, lalu simpan faktur.</p>
+
+
+
+<p class="wp-block-paragraph">Cantumkan siapa yang boleh mengubah harga. Petunjuk singkat memudahkan karyawan baru dan mengurangi salah input.</p>
+
+
+
+<p class="wp-block-paragraph">Terakhir, jadwalkan pemeriksaan daftar barang setiap bulan. Hapus kode ganda, tandai produk yang tidak dijual lagi, dan pastikan harga terbaru sudah disetujui sebelum faktur baru diterbitkan.</p>
+
+
+
+<h2 class="wp-block-heading">Tips Praktis dan Kesalahan Umum</h2>
+
+
+
+<p class="wp-block-paragraph">Kesalahan yang sering terjadi:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Lupa mengunci rentang.</li>
+
+
+
+<li>Tidak memakai FALSE.</li>
+
+
+
+<li>Kode ganda.</li>
+
+
+
+<li>Harga faktur lama berubah.</li>
+
+
+
+<li>Menimpa rumus dengan angka.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Tips praktisnya:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Pakai kode konsisten.</li>
+
+
+
+<li>Gunakan dropdown.</li>
+
+
+
+<li>Uji rumus.</li>
+
+
+
+<li>Arsipkan faktur final.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">FAQ: Pertanyaan Sering Diajukan</h2>
+
+
+
+<h3 class="wp-block-heading">Apakah Google Sheets mendukung fungsi ini?</h3>
+
+
+
+<p class="wp-block-paragraph">Google Sheets mendukung VLOOKUP dan XLOOKUP. Pemisah rumus mengikuti pengaturan lokal.</p>
+
+
+
+<h3 class="wp-block-heading">Mengapa kode terlihat sama tetapi tidak ditemukan?</h3>
+
+
+
+<p class="wp-block-paragraph">Periksa spasi, karakter tersembunyi, atau perbedaan tipe angka dan teks.</p>
+
+
+
+<h3 class="wp-block-heading">Apakah faktur Excel cukup untuk usaha?</h3>
+
+
+
+<p class="wp-block-paragraph">Cukup untuk kebutuhan sederhana, tetapi pertimbangkan aplikasi saat volume dan pengguna bertambah.</p>
+
+
+
+<h2 class="wp-block-heading">Kesimpulan</h2>
+
+
+
+<p class="wp-block-paragraph">VLOOKUP dan XLOOKUP mempercepat pengisian faktur bila daftar barang rapi. Gunakan pencocokan persis, uji error, dan simpan faktur final.</p>
+
+
+
+<p class="wp-block-paragraph">Baca juga <a href="/pivottable-excel-rekap-penjualan/">PivotTable untuk Rekap Penjualan</a>. Rumus mana yang Anda pakai? Tulis di kolom komentar.</p>
+
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/vlookup-dan-xlookup-trik-membuat-faktur-otomatis/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

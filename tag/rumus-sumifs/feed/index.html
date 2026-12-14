@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>rumus SUMIFS &#8211; CatatKu</title>
+	<atom:link href="https://catatku.github.io/tag/rumus-sumifs/feed/" rel="self" type="application/rss+xml" />
+	<link>https://catatku.github.io/</link>
+	<description>Akuntansi Dalam Praktik</description>
+	<lastBuildDate>Sun, 13 Dec 2026 09:58:19 +0000</lastBuildDate>
+	<language>id</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://catatku.github.io/wp-content/uploads/2026/11/6305225820229800938-removebg-preview.png</url>
+	<title>rumus SUMIFS &#8211; CatatKu</title>
+	<link>https://catatku.github.io/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Google Sheets untuk Pembukuan Bersama: AturAkses dan Rumusnya</title>
+		<link>https://catatku.github.io/google-sheets-untuk-pembukuan-bersama-aturakses-dan-rumusnya/</link>
+					<comments>https://catatku.github.io/google-sheets-untuk-pembukuan-bersama-aturakses-dan-rumusnya/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 09:57:53 +0000</pubDate>
+				<category><![CDATA[Tips & Trik]]></category>
+		<category><![CDATA[Google Sheets]]></category>
+		<category><![CDATA[kolaborasi]]></category>
+		<category><![CDATA[pembukuan online]]></category>
+		<category><![CDATA[rumus SUMIFS]]></category>
+		<category><![CDATA[tips spreadsheet]]></category>
+		<guid isPermaLink="false">https://catatku.github.io/?p=397</guid>
+
+					<description><![CDATA[ Pakai Google Sheets untuk pembukuan bersama: atur akses, proteksi sel, rumus SUMIFS, validasi data, dan riwayat versi.]]></description>
+										<content:encoded><![CDATA[
+
+<p class="wp-block-paragraph">Usaha Anda punya dua cabang dan tiga orang yang mencatat transaksi. File Excel dikirim lewat pesan, lalu muncul versi ganda. Mana yang paling baru? Siapa yang mengubah angka kemarin?</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Google Sheets</strong> membantu mengatasi masalah ini karena banyak orang dapat bekerja di satu file yang sama. Artikel ini membahas cara mengatur akses, menjaga data tetap rapi, dan membuat rekap otomatis dengan rumus.</p>
+
+
+
+<h2 class="wp-block-heading">Pengertian dan Konsep Dasar</h2>
+
+
+
+<p class="wp-block-paragraph">Google Sheets adalah spreadsheet berbasis web yang dapat dibuka dari komputer atau ponsel. Beberapa orang bisa mengisi data secara bersamaan, dan perubahan tersimpan otomatis.</p>
+
+
+
+<p class="wp-block-paragraph">Keunggulan untuk pembukuan tim antara lain riwayat versi, pengaturan akses per orang, serta komentar pada sel. Kekurangannya, pembukuan bergantung pada akun dan koneksi internet.</p>
+
+
+
+<p class="wp-block-paragraph">Pembukuan di spreadsheet tetap harus mengikuti prinsip akuntansi dasar. Catat transaksi lengkap dengan tanggal, bukti, dan keterangan agar bisa disusun menjadi laporan menurut SAK EMKM.</p>
+
+
+
+<p class="wp-block-paragraph">Spreadsheet cocok untuk usaha kecil dengan transaksi terbatas. Bila volume tumbuh pesat, pertimbangkan aplikasi akuntansi khusus.</p>
+
+
+
+<h2 class="wp-block-heading">Komponen dan Rumus Penting</h2>
+
+
+
+<p class="wp-block-paragraph">Hal yang perlu disiapkan:</p>
+
+
+
+<ol class="wp-block-list">
+<li>Lembar data transaksi sebagai sumber tunggal.</li>
+
+
+
+<li>Lembar rekap yang hanya berisi rumus.</li>
+
+
+
+<li>Daftar pilihan seperti outlet dan produk.</li>
+
+
+
+<li>Aturan akses dan pemeriksa.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Rumus utama:</p>
+
+
+
+<ul class="wp-block-list">
+<li><code>=SUMIFS(F:F;B:B;"Outlet A")</code> untuk menjumlah per outlet.</li>
+
+
+
+<li><code>=SUMIFS(F:F;C:C;"Kopi")</code> untuk menjumlah per produk.</li>
+
+
+
+<li><code>=SUMIFS(F:F;B:B;H2;C:C;I2)</code> untuk dua syarat sekaligus.</li>
+
+
+
+<li><code>=QUERY(A:F;"select B, sum(F) group by B";1)</code> untuk rekap otomatis.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Pemisah rumus mengikuti pengaturan bahasa dan wilayah. Gunakan titik koma bila koma tidak berfungsi.</p>
+
+
+
+<h2 class="wp-block-heading">Contoh Kasus: Kedai Kopi Dua Cabang</h2>
+
+
+
+<p class="wp-block-paragraph">Kedai mencatat penjualan harian di satu lembar bernama <code>Transaksi</code>.</p>
+
+
+
+<h3 class="wp-block-heading">Lembar Transaksi</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Tanggal</th><th>Outlet</th><th>Produk</th><th class="has-text-align-right" data-align="right">Jumlah</th><th class="has-text-align-right" data-align="right">Harga (Rp)</th><th class="has-text-align-right" data-align="right">Total (Rp)</th></tr></thead><tbody><tr><td>1 Des</td><td>Outlet A</td><td>Kopi</td><td class="has-text-align-right" data-align="right">20</td><td class="has-text-align-right" data-align="right">18.000</td><td class="has-text-align-right" data-align="right">360.000</td></tr><tr><td>1 Des</td><td>Outlet B</td><td>Kopi</td><td class="has-text-align-right" data-align="right">15</td><td class="has-text-align-right" data-align="right">18.000</td><td class="has-text-align-right" data-align="right">270.000</td></tr><tr><td>1 Des</td><td>Outlet A</td><td>Teh</td><td class="has-text-align-right" data-align="right">10</td><td class="has-text-align-right" data-align="right">12.000</td><td class="has-text-align-right" data-align="right">120.000</td></tr><tr><td>1 Des</td><td>Outlet B</td><td>Teh</td><td class="has-text-align-right" data-align="right">8</td><td class="has-text-align-right" data-align="right">12.000</td><td class="has-text-align-right" data-align="right">96.000</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Kolom Total diisi dengan <code>=D2*E2</code>.</p>
+
+
+
+<h3 class="wp-block-heading">Lembar Rekap per Outlet</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Outlet</th><th class="has-text-align-right" data-align="right">Total Penjualan (Rp)</th></tr></thead><tbody><tr><td>Outlet A</td><td class="has-text-align-right" data-align="right">480.000</td></tr><tr><td>Outlet B</td><td class="has-text-align-right" data-align="right">366.000</td></tr><tr><td><strong>Total</strong></td><td class="has-text-align-right" data-align="right"><strong>846.000</strong></td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Rekap per Produk</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Produk</th><th class="has-text-align-right" data-align="right">Total Penjualan (Rp)</th></tr></thead><tbody><tr><td>Kopi</td><td class="has-text-align-right" data-align="right">630.000</td></tr><tr><td>Teh</td><td class="has-text-align-right" data-align="right">216.000</td></tr><tr><td><strong>Total</strong></td><td class="has-text-align-right" data-align="right"><strong>846.000</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Kedua rekap menghasilkan total yang sama. Itu cara cepat memeriksa kesalahan: bila totalnya berbeda, ada baris dengan outlet atau produk yang salah ketik.</p>
+
+
+
+<p class="wp-block-paragraph">[Sisipkan Gambar: tangkapan layar lembar Transaksi di kiri dan lembar Rekap di kanan]</p>
+
+
+
+<h3 class="wp-block-heading">Mengatur Akses dengan Hati-Hati</h3>
+
+
+
+<p class="wp-block-paragraph">Gunakan tombol Bagikan untuk mengundang orang berdasarkan alamat surel. Pilih peran sesuai kebutuhan:</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Peran</th><th>Dapat Melakukan</th><th>Cocok untuk</th></tr></thead><tbody><tr><td>Pelihat</td><td>Hanya melihat</td><td>Pemilik modal, akuntan eksternal</td></tr><tr><td>Pemberi komentar</td><td>Melihat dan berkomentar</td><td>Pemeriksa</td></tr><tr><td>Editor</td><td>Mengubah isi</td><td>Kasir, admin</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Hindari berbagi tautan ke &#8220;siapa saja yang memiliki tautan&#8221; untuk data keuangan. Undang orang tertentu agar akses bisa dicabut kapan saja.</p>
+
+
+
+<p class="wp-block-paragraph">Pemilik file sebaiknya adalah akun usaha, bukan akun pribadi karyawan. Dengan begitu file tidak hilang saat karyawan berhenti.</p>
+
+
+
+<h3 class="wp-block-heading">Melindungi Sel dan Rumus</h3>
+
+
+
+<p class="wp-block-paragraph">Rekap yang berisi rumus mudah rusak bila tertimpa angka.</p>
+
+
+
+<ul class="wp-block-list">
+<li>Pilih menu <strong>Data &gt; Lindungi lembar dan rentang</strong>.</li>
+
+
+
+<li>Lindungi lembar Rekap atau kolom Total.</li>
+
+
+
+<li>Izinkan hanya pemilik atau admin untuk mengedit.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Proteksi bukan pengaman sempurna. Editor dengan hak penuh masih dapat mengubah pengaturan, jadi batasi jumlah editor.</p>
+
+
+
+<h3 class="wp-block-heading">Validasi Data agar Input Seragam</h3>
+
+
+
+<p class="wp-block-paragraph">Gunakan <strong>Data &gt; Validasi data</strong> untuk membuat dropdown pada kolom Outlet dan Produk.</p>
+
+
+
+<p class="wp-block-paragraph">Hasilnya penulisan seragam. Tidak ada lagi &#8220;Outlet A&#8221;, &#8220;outlet a&#8221;, dan &#8220;Outlet  A&#8221; yang dianggap berbeda oleh rumus.</p>
+
+
+
+<p class="wp-block-paragraph">Tambahkan juga validasi pada kolom Jumlah agar hanya menerima angka positif.</p>
+
+
+
+<h3 class="wp-block-heading">Memanfaatkan Riwayat Versi</h3>
+
+
+
+<p class="wp-block-paragraph">Buka <strong>File &gt; Riwayat versi &gt; Lihat riwayat versi</strong> untuk melihat siapa mengubah apa dan kapan.</p>
+
+
+
+<p class="wp-block-paragraph">Fitur ini berguna saat ada angka yang berubah tanpa penjelasan. Anda bisa mengembalikan file ke versi sebelumnya.</p>
+
+
+
+<p class="wp-block-paragraph">Namun, jangan menjadikannya pengganti kontrol. Bila ada dugaan manipulasi, hentikan akses terlebih dahulu dan telusuri bersama pihak yang berwenang.</p>
+
+
+
+<h3 class="wp-block-heading">Menghubungkan Beberapa File</h3>
+
+
+
+<p class="wp-block-paragraph">Fungsi <code>IMPORTRANGE</code> dapat mengambil data dari file lain. Misalnya, setiap cabang memiliki file sendiri dan pusat membuat file rekap gabungan.</p>
+
+
+
+<p class="wp-block-paragraph">Saat pertama dipakai, Anda perlu memberi izin akses antar file. Bila akses dicabut, rumus menampilkan galat.</p>
+
+
+
+<p class="wp-block-paragraph">Dokumentasikan alamat file sumber di lembar petunjuk agar penerus mengetahui asal data.</p>
+
+
+
+<h3 class="wp-block-heading">Membuat Cadangan</h3>
+
+
+
+<p class="wp-block-paragraph">Walaupun tersimpan di awan, buat salinan berkala. Pilih <strong>File &gt; Buat salinan</strong> atau unduh sebagai Excel setiap akhir bulan.</p>
+
+
+
+<p class="wp-block-paragraph">Simpan cadangan di folder terpisah dengan nama bertanggal. Cara ini melindungi dari penghapusan tidak sengaja.</p>
+
+
+
+<p class="wp-block-paragraph">Pastikan hanya orang tertentu yang dapat mengakses folder cadangan.</p>
+
+
+
+<h3 class="wp-block-heading">Menutup Periode</h3>
+
+
+
+<p class="wp-block-paragraph">Setelah laporan bulanan disetujui, salin lembar transaksi bulan itu ke arsip, lalu kunci. Mulai bulan baru dengan lembar bersih atau filter tanggal.</p>
+
+
+
+<p class="wp-block-paragraph">Hal ini mencegah perubahan tidak sengaja pada data lama dan mempercepat kinerja file.</p>
+
+
+
+<h3 class="wp-block-heading">Latihan Singkat</h3>
+
+
+
+<p class="wp-block-paragraph">Tambahkan kolom Kasir pada lembar Transaksi. Buat rekap penjualan per kasir dengan <code>=SUMIFS(F:F;G:G;"Rina")</code>.</p>
+
+
+
+<p class="wp-block-paragraph">Bila total seluruh kasir tidak sama dengan total outlet, ada baris yang kolom kasirnya kosong atau salah tulis. Cara ini sekaligus melatih kebiasaan memeriksa silang.</p>
+
+
+
+<h3 class="wp-block-heading">Menyiapkan Panduan Pengisian</h3>
+
+
+
+<p class="wp-block-paragraph">Buat satu lembar berisi aturan: isi data setiap hari sebelum toko tutup, gunakan dropdown, jangan menghapus baris, dan beri komentar bila ada koreksi.</p>
+
+
+
+<p class="wp-block-paragraph">Panduan sederhana mencegah kesalahan umum, terutama pada karyawan baru. Cantumkan nama orang yang dapat dihubungi bila ada kendala.</p>
+
+
+
+<h3 class="wp-block-heading">Bila Data Mulai Berat</h3>
+
+
+
+<p class="wp-block-paragraph">File dengan puluhan ribu baris dapat terasa lambat. Pindahkan data lama ke berkas arsip dan sisakan periode berjalan.</p>
+
+
+
+<p class="wp-block-paragraph">Hindari rumus yang merujuk kolom penuh di banyak sel bila tidak perlu. Gunakan rentang yang lebih spesifik untuk mempercepat perhitungan.</p>
+
+
+
+<p class="wp-block-paragraph">Bila kebutuhan terus bertambah, itu tanda untuk mempertimbangkan aplikasi akuntansi atau basis data yang lebih sesuai.</p>
+
+
+
+<h2 class="wp-block-heading">Tips Praktis dan Kesalahan Umum</h2>
+
+
+
+<p class="wp-block-paragraph">Kesalahan yang sering terjadi:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Membagikan tautan terbuka.</li>
+
+
+
+<li>Mengetik manual hasil rekap.</li>
+
+
+
+<li>Membiarkan penulisan nama tidak seragam.</li>
+
+
+
+<li>Tidak membatasi jumlah editor.</li>
+
+
+
+<li>Tidak punya cadangan.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Tips praktisnya:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Gunakan satu lembar sumber data.</li>
+
+
+
+<li>Buat dropdown.</li>
+
+
+
+<li>Lindungi rumus.</li>
+
+
+
+<li>Tinjau riwayat versi tiap minggu.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">FAQ: Pertanyaan Sering Diajukan</h2>
+
+
+
+<h3 class="wp-block-heading">Apakah Google Sheets aman untuk data keuangan?</h3>
+
+
+
+<p class="wp-block-paragraph">Cukup untuk usaha kecil bila akses dibatasi, verifikasi dua langkah aktif, dan cadangan rutin. Untuk data yang sangat sensitif, pertimbangkan sistem dengan kontrol lebih ketat.</p>
+
+
+
+<h3 class="wp-block-heading">Bisakah dipakai tanpa internet?</h3>
+
+
+
+<p class="wp-block-paragraph">Ada mode luring, tetapi harus disiapkan lebih dahulu dan fungsinya terbatas. Pastikan perubahan tersinkron setelah kembali daring.</p>
+
+
+
+<h3 class="wp-block-heading">Apakah rumus Excel bisa dipakai?</h3>
+
+
+
+<p class="wp-block-paragraph">Sebagian besar sama, misalnya SUM, SUMIFS, dan VLOOKUP. Beberapa fungsi, seperti QUERY, khusus untuk Google Sheets.</p>
+
+
+
+<h2 class="wp-block-heading">Kesimpulan</h2>
+
+
+
+<p class="wp-block-paragraph">Google Sheets memudahkan pembukuan bersama bila akses diatur, data diseragamkan, dan rumus dilindungi. Mulailah dengan satu lembar sumber dan satu lembar rekap.</p>
+
+
+
+<p class="wp-block-paragraph">Baca juga <a href="/pembukuan-excel-sederhana/">Pembukuan Excel Sederhana</a>. Apakah tim Anda sudah memakai spreadsheet bersama? Tulis di kolom komentar.</p>
+
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/google-sheets-untuk-pembukuan-bersama-aturakses-dan-rumusnya/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Pembukuan Excel Sederhana dengan Rumus Otomatis</title>
+		<link>https://catatku.github.io/pembukuan-excel-sederhana-dengan-rumus-otomatis/</link>
+					<comments>https://catatku.github.io/pembukuan-excel-sederhana-dengan-rumus-otomatis/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 11:43:34 +0000</pubDate>
+				<category><![CDATA[Tips & Trik]]></category>
+		<category><![CDATA[buku kas]]></category>
+		<category><![CDATA[pembukuan Excel]]></category>
+		<category><![CDATA[rumus SUMIFS]]></category>
+		<category><![CDATA[tips Excel]]></category>
+		<category><![CDATA[usaha pemula]]></category>
+		<guid isPermaLink="false">http://localhost/akuntansikita/wordpress-7.0.4-id_ID/?p=258</guid>
+
+					<description><![CDATA[Buat pembukuan Excel sederhana dengan rumus saldo otomatis, SUMIFS, dan validasi data. Cocok untuk pemula dan pemilik usaha.]]></description>
+										<content:encoded><![CDATA[
+
+<p class="wp-block-paragraph">Menghitung saldo kas dengan kalkulator memakan waktu dan rawan salah. Saat transaksi makin banyak, mencari penyebab selisih juga terasa melelahkan.</p>
+
+
+
+<p class="wp-block-paragraph">Anda bisa membuat <strong>pembukuan Excel</strong> yang praktis tanpa keahlian pemrograman. Artikel ini membahas susunan kolom, rumus penting, simulasi usaha laundry, dan cara menjaga data tetap rapi.</p>
+
+
+
+<h2 class="wp-block-heading">Pengertian dan Konsep Dasar</h2>
+
+
+
+<p class="wp-block-paragraph">Pembukuan Excel adalah pencatatan transaksi keuangan memakai lembar kerja. Excel membantu menghitung, menyaring, dan merangkum data.</p>
+
+
+
+<p class="wp-block-paragraph">Namun, Excel hanyalah alat. Anda tetap harus menentukan akun dan bukti transaksi dengan benar. Rumus yang rapi tidak bisa memperbaiki data yang salah.</p>
+
+
+
+<p class="wp-block-paragraph">Lembar dalam artikel ini adalah <strong>buku kas</strong>. Ia mencatat pergerakan uang, bukan menggantikan seluruh laporan keuangan.</p>
+
+
+
+<p class="wp-block-paragraph">Untuk menyusun laporan sesuai SAK EMKM, Anda juga perlu mencatat piutang, utang, persediaan, aset tetap, dan penyesuaian akrual.</p>
+
+
+
+<p class="wp-block-paragraph">Gunakan nama akun yang konsisten, misalnya:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Kas.</li>
+
+
+
+<li>Modal pemilik.</li>
+
+
+
+<li>Pendapatan jasa.</li>
+
+
+
+<li>Beban perlengkapan.</li>
+
+
+
+<li>Beban listrik.</li>
+
+
+
+<li>Prive.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">Komponen dan Rumus Penting</h2>
+
+
+
+<p class="wp-block-paragraph">Buat tabel transaksi dengan enam kolom:</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Kolom A:</strong> Tanggal.</li>
+
+
+
+<li><strong>Kolom B:</strong> Keterangan.</li>
+
+
+
+<li><strong>Kolom C:</strong> Akun.</li>
+
+
+
+<li><strong>Kolom D:</strong> Kas masuk.</li>
+
+
+
+<li><strong>Kolom E:</strong> Kas keluar.</li>
+
+
+
+<li><strong>Kolom F:</strong> Saldo.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Baris 1 dipakai sebagai judul kolom. Transaksi pertama dimulai pada baris 2.</p>
+
+
+
+<p class="wp-block-paragraph">Berikut rumus yang berguna:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Saldo pertama di F2:</strong> <code>=D2-E2</code></li>
+
+
+
+<li><strong>Saldo berikutnya di F3:</strong> <code>=F2+D3-E3</code></li>
+
+
+
+<li><strong>Total kas masuk:</strong> <code>=SUM(D2:D6)</code></li>
+
+
+
+<li><strong>Total kas keluar:</strong> <code>=SUM(E2:E6)</code></li>
+
+
+
+<li><strong>Total pendapatan jasa:</strong> <code>=SUMIFS(D2:D6;C2:C6;"Pendapatan Jasa")</code></li>
+
+
+
+<li><strong>Cek saldo:</strong> <code>=SUM(D2:D6)-SUM(E2:E6)</code></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Contoh di atas memakai titik koma sebagai pemisah argumen. Jika pengaturan perangkat Anda memakai format lain, ganti dengan koma.</p>
+
+
+
+<p class="wp-block-paragraph">Setelah mengisi F3, salin rumus ke bawah. Excel akan menyesuaikan nomor baris secara otomatis.</p>
+
+
+
+<h2 class="wp-block-heading">Contoh Kasus: Usaha Laundry Bersih</h2>
+
+
+
+<p class="wp-block-paragraph">Laundry Bersih mulai beroperasi pada 1 Desember 2026. Saldo kas sebelum setoran modal adalah nol.</p>
+
+
+
+<h3 class="wp-block-heading">Tabel Transaksi</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Tanggal</th><th>Keterangan</th><th>Akun</th><th class="has-text-align-right" data-align="right">Kas Masuk (Rp)</th><th class="has-text-align-right" data-align="right">Kas Keluar (Rp)</th><th class="has-text-align-right" data-align="right">Saldo (Rp)</th></tr></thead><tbody><tr><td>1 Des</td><td>Setoran pemilik</td><td>Modal Pemilik</td><td class="has-text-align-right" data-align="right">5.000.000</td><td class="has-text-align-right" data-align="right">0</td><td class="has-text-align-right" data-align="right">5.000.000</td></tr><tr><td>2 Des</td><td>Cucian pelanggan</td><td>Pendapatan Jasa</td><td class="has-text-align-right" data-align="right">750.000</td><td class="has-text-align-right" data-align="right">0</td><td class="has-text-align-right" data-align="right">5.750.000</td></tr><tr><td>3 Des</td><td>Deterjen habis pakai</td><td>Beban Perlengkapan</td><td class="has-text-align-right" data-align="right">0</td><td class="has-text-align-right" data-align="right">200.000</td><td class="has-text-align-right" data-align="right">5.550.000</td></tr><tr><td>5 Des</td><td>Tagihan listrik</td><td>Beban Listrik</td><td class="has-text-align-right" data-align="right">0</td><td class="has-text-align-right" data-align="right">350.000</td><td class="has-text-align-right" data-align="right">5.200.000</td></tr><tr><td>7 Des</td><td>Cucian pelanggan</td><td>Pendapatan Jasa</td><td class="has-text-align-right" data-align="right">900.000</td><td class="has-text-align-right" data-align="right">0</td><td class="has-text-align-right" data-align="right">6.100.000</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Deterjen pada contoh langsung habis dipakai. Jika Anda membeli untuk stok, catat dahulu sebagai perlengkapan, lalu bebankan bagian yang terpakai.</p>
+
+
+
+<h3 class="wp-block-heading">Ringkasan Otomatis</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Informasi</th><th class="has-text-align-right" data-align="right">Hasil (Rp)</th></tr></thead><tbody><tr><td>Total kas masuk</td><td class="has-text-align-right" data-align="right">6.650.000</td></tr><tr><td>Total kas keluar</td><td class="has-text-align-right" data-align="right">550.000</td></tr><tr><td>Saldo akhir</td><td class="has-text-align-right" data-align="right">6.100.000</td></tr><tr><td>Pendapatan jasa</td><td class="has-text-align-right" data-align="right">1.650.000</td></tr><tr><td>Total beban</td><td class="has-text-align-right" data-align="right">550.000</td></tr><tr><td>Selisih pendapatan dan beban</td><td class="has-text-align-right" data-align="right">1.100.000</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Kas masuk Rp6.650.000 tidak sama dengan pendapatan. Setoran modal Rp5.000.000 menambah kas dan ekuitas, tetapi bukan penjualan.</p>
+
+
+
+<p class="wp-block-paragraph">Selisih Rp1.100.000 juga belum tentu laba final. Anda masih perlu memeriksa gaji terutang, penyusutan, dan transaksi lain.</p>
+
+
+
+<p class="wp-block-paragraph">[Sisipkan Gambar: tangkapan layar tabel buku kas dengan sorotan pada kolom Akun dan rumus saldo]</p>
+
+
+
+<h3 class="wp-block-heading">Cara Membuat Langkah demi Langkah</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Langkah 1: Jadikan Data sebagai Tabel.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Pilih area data, lalu gunakan menu <strong>Insert &gt; Table</strong>. Centang opsi bahwa data memiliki judul.</p>
+
+
+
+<p class="wp-block-paragraph">Tabel Excel memudahkan penyaringan dan membantu format serta rumus berlanjut pada baris baru.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Langkah 2: Buat Daftar Akun.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Buat lembar bernama <code>Akun</code>. Isi satu nama akun pada setiap baris.</p>
+
+
+
+<p class="wp-block-paragraph">Kemudian pilih kolom akun di lembar transaksi. Buka <strong>Data &gt; Data Validation</strong>, pilih <strong>List</strong>, lalu arahkan ke daftar tersebut.</p>
+
+
+
+<p class="wp-block-paragraph">Pilihan dropdown mencegah perbedaan penulisan seperti &#8220;Listrik&#8221;, &#8220;Beban listrik&#8221;, dan &#8220;Bayar PLN&#8221;.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Langkah 3: Format Angka dan Tanggal.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Gunakan format tanggal asli, bukan teks. Beri pemisah ribuan pada kolom nilai.</p>
+
+
+
+<p class="wp-block-paragraph">Jangan mengetik &#8220;Rp&#8221; secara manual di setiap sel. Gunakan pengaturan format angka agar nilai tetap bisa dihitung.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Langkah 4: Buat Rekap Bulanan.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Siapkan lembar ringkasan. Anda bisa memakai SUMIFS atau PivotTable untuk menjumlahkan transaksi menurut akun.</p>
+
+
+
+<p class="wp-block-paragraph">Untuk periode tertentu, isi tanggal awal di H1 dan tanggal akhir di H2. Lalu gunakan:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=SUMIFS(D:D;C:C;"Pendapatan Jasa";A:A;"&gt;="&amp;H1;A:A;"&lt;="&amp;H2)</code></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Langkah 5: Cocokkan dengan Kas Nyata.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Hitung uang tunai dan cek mutasi rekening. Jika saldo berbeda, telusuri transaksi yang belum tercatat atau tercatat dua kali.</p>
+
+
+
+<h3 class="wp-block-heading">Contoh Rekap per Akun</h3>
+
+
+
+<p class="wp-block-paragraph">Lembar ringkasan memudahkan Anda melihat pola. Tulis nama akun di kolom A pada lembar baru, lalu jumlahkan kas masuk dan keluarnya dengan SUMIFS.</p>
+
+
+
+<p class="wp-block-paragraph">Jika lembar transaksi bernama <code>Transaksi</code> dan nama akun berada di A2, gunakan:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=SUMIFS(Transaksi!E:E;Transaksi!C:C;A2)</code></p>
+
+
+
+<p class="wp-block-paragraph">Rumus tersebut menjumlahkan kas keluar untuk akun di A2. Ganti kolom E dengan D untuk menghitung kas masuk.</p>
+
+
+
+<h3 class="wp-block-heading">Menambahkan Penanda Otomatis</h3>
+
+
+
+<p class="wp-block-paragraph">Anda bisa memberi peringatan saat saldo mulai menipis. Tambahkan kolom Status di G, lalu isi G2 dengan rumus berikut:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=IF(F2&lt;500000;"Saldo menipis";"Aman")</code></p>
+
+
+
+<p class="wp-block-paragraph">Angka Rp500.000 hanya contoh. Tentukan batas sesuai kebutuhan belanja dan tagihan usaha Anda.</p>
+
+
+
+<p class="wp-block-paragraph">Gunakan juga <strong>Conditional Formatting</strong> untuk memberi warna pada saldo negatif. Saldo kas negatif biasanya menandakan salah input atau transaksi yang tertukar urutannya.</p>
+
+
+
+<h3 class="wp-block-heading">Kapan Perlu Beralih ke Aplikasi Akuntansi?</h3>
+
+
+
+<p class="wp-block-paragraph">Excel nyaman untuk memulai, tetapi punya batas. Kesalahan rumus bisa tersembunyi, apalagi bila beberapa orang mengubah file yang sama.</p>
+
+
+
+<p class="wp-block-paragraph">Pertimbangkan aplikasi akuntansi bila Anda sering melakukan penjualan kredit, mengelola banyak jenis stok, atau membuka cabang. Sebelum pindah, rapikan daftar akun dan tentukan saldo awal.</p>
+
+
+
+<p class="wp-block-paragraph">Bandingkan biaya langganan, kemudahan ekspor data, dan pengaturan hak akses. Coba dengan sebagian transaksi, lalu cocokkan hasilnya dengan catatan Excel Anda.</p>
+
+
+
+<p class="wp-block-paragraph">Apa pun alatnya, sisihkan waktu rutin untuk memeriksa catatan. Lima menit setiap sore biasanya lebih ringan daripada merapikan transaksi sebulan penuh sekaligus.</p>
+
+
+
+<h2 class="wp-block-heading">Tips Praktis dan Kesalahan Umum</h2>
+
+
+
+<p class="wp-block-paragraph">Hindari kesalahan berikut:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Menggabungkan sel di tengah data.</li>
+
+
+
+<li>Menyisipkan baris subtotal di dalam daftar transaksi.</li>
+
+
+
+<li>Menulis angka sebagai teks.</li>
+
+
+
+<li>Menimpa rumus saldo dengan angka manual.</li>
+
+
+
+<li>Membuat banyak file berbeda tanpa nama versi.</li>
+
+
+
+<li>Mencatat transfer antarrekening sendiri sebagai pendapatan.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Tips keamanan dan efisiensi:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Gunakan <strong>Freeze Panes</strong> agar judul tetap terlihat.</li>
+
+
+
+<li>Tekan <strong>Ctrl + T</strong> untuk membuat tabel.</li>
+
+
+
+<li>Kunci sel rumus bila banyak orang mengakses file.</li>
+
+
+
+<li>Aktifkan riwayat versi pada penyimpanan awan bila tersedia.</li>
+
+
+
+<li>Simpan cadangan secara berkala.</li>
+
+
+
+<li>Lampirkan nomor bukti pada kolom tambahan.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Jika Anda mengurutkan data, periksa kembali rumus saldo. Saldo berjalan bergantung pada urutan transaksi.</p>
+
+
+
+<p class="wp-block-paragraph">Pastikan juga rentang rumus mencakup baris baru. Rentang <code>D2:D6</code> perlu diperluas bila transaksi bertambah, kecuali Anda memakai referensi tabel.</p>
+
+
+
+<h2 class="wp-block-heading">FAQ: Pertanyaan Sering Diajukan</h2>
+
+
+
+<h3 class="wp-block-heading">Apakah rumus ini bisa dipakai di Google Sheets?</h3>
+
+
+
+<p class="wp-block-paragraph">SUM dan SUMIFS juga tersedia di Google Sheets. Menu dan pemisah rumus dapat berbeda sesuai pengaturan lokal.</p>
+
+
+
+<h3 class="wp-block-heading">Apakah pembukuan Excel cukup untuk UMKM?</h3>
+
+
+
+<p class="wp-block-paragraph">Cukup untuk tahap awal bila pencatatan disiplin dan transaksi masih terkendali. Pertimbangkan aplikasi akuntansi saat stok, pengguna, dan cabang bertambah.</p>
+
+
+
+<h3 class="wp-block-heading">Mengapa SUMIFS menghasilkan nol?</h3>
+
+
+
+<p class="wp-block-paragraph">Periksa ejaan akun, spasi tersembunyi, format angka, dan ukuran rentang. Semua rentang harus sejajar.</p>
+
+
+
+<h2 class="wp-block-heading">Kesimpulan</h2>
+
+
+
+<p class="wp-block-paragraph">Pembukuan Excel yang baik memiliki kolom konsisten, daftar akun, rumus saldo, dan pencocokan berkala. Mulailah sederhana, lalu tambah fitur sesuai kebutuhan.</p>
+
+
+
+<p class="wp-block-paragraph">Baca juga <a href="/cara-memisahkan-keuangan-usaha-dan-pribadi/">Cara Memisahkan Keuangan Usaha dan Pribadi</a> sebelum mengisi catatan Anda. Ada rumus yang error? Tulis di kolom komentar.</p>
+
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/pembukuan-excel-sederhana-dengan-rumus-otomatis/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

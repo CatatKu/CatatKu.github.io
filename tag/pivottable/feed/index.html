@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>PivotTable &#8211; CatatKu</title>
+	<atom:link href="https://catatku.github.io/tag/pivottable/feed/" rel="self" type="application/rss+xml" />
+	<link>https://catatku.github.io/</link>
+	<description>Akuntansi Dalam Praktik</description>
+	<lastBuildDate>Wed, 09 Dec 2026 05:29:17 +0000</lastBuildDate>
+	<language>id</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://catatku.github.io/wp-content/uploads/2026/11/6305225820229800938-removebg-preview.png</url>
+	<title>PivotTable &#8211; CatatKu</title>
+	<link>https://catatku.github.io/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>PivotTable Excel: Trik Rekap Penjualan dalam Hitungan Menit</title>
+		<link>https://catatku.github.io/pivottable-excel-trik-rekap-penjualan-dalam-hitungan-menit/</link>
+					<comments>https://catatku.github.io/pivottable-excel-trik-rekap-penjualan-dalam-hitungan-menit/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 05:28:49 +0000</pubDate>
+				<category><![CDATA[Tips & Trik]]></category>
+		<category><![CDATA[Excel]]></category>
+		<category><![CDATA[laporan keuangan]]></category>
+		<category><![CDATA[PivotTable]]></category>
+		<category><![CDATA[rekap penjualan]]></category>
+		<category><![CDATA[tips Excel]]></category>
+		<guid isPermaLink="false">http://localhost/akuntansikita/wordpress-7.0.4-id_ID/?p=326</guid>
+
+					<description><![CDATA[Pakai PivotTable Excel untuk merekap penjualan per produk dan metode bayar dalam hitungan menit, lengkap dengan contoh.]]></description>
+										<content:encoded><![CDATA[
+
+<p class="wp-block-paragraph">Menyaring data satu per satu lalu menjumlahkannya dengan kalkulator menghabiskan waktu. Saat pemilik meminta rekap lain, Anda harus mengulang dari awal.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>PivotTable</strong> menyelesaikan pekerjaan itu dengan beberapa klik. Artikel ini mengajarkan persiapan data, langkah membuat rekap, dan cara memeriksa hasilnya.</p>
+
+
+
+<h2 class="wp-block-heading">Pengertian dan Konsep Dasar</h2>
+
+
+
+<p class="wp-block-paragraph">PivotTable adalah fitur Excel untuk merangkum data menurut kategori. Anda bisa menjumlahkan, menghitung transaksi, atau mencari rata-rata tanpa mengubah data sumber.</p>
+
+
+
+<p class="wp-block-paragraph">Fitur ini cocok untuk daftar penjualan, pengeluaran, persediaan, dan piutang.</p>
+
+
+
+<p class="wp-block-paragraph">Perlu diingat, PivotTable bukan laporan keuangan. Ia alat rekap. Penyajian laporan sesuai SAK EMKM tetap membutuhkan klasifikasi akun, penyesuaian akrual, dan catatan.</p>
+
+
+
+<p class="wp-block-paragraph">Kualitas hasil bergantung pada kualitas data. Kategori yang ditulis tidak konsisten akan terhitung terpisah.</p>
+
+
+
+<h2 class="wp-block-heading">Komponen dan Rumus Penting</h2>
+
+
+
+<p class="wp-block-paragraph">PivotTable memiliki empat area:</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Rows:</strong> kategori yang tampil sebagai baris.</li>
+
+
+
+<li><strong>Columns:</strong> kategori yang tampil sebagai kolom.</li>
+
+
+
+<li><strong>Values:</strong> angka yang dihitung.</li>
+
+
+
+<li><strong>Filters:</strong> penyaring seluruh laporan.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Rumus pendukung:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Total penjualan</strong> = Jumlah × Harga satuan</li>
+
+
+
+<li><strong>Porsi produk</strong> = Penjualan produk ÷ Total penjualan × 100%</li>
+
+
+
+<li><strong>Cek total:</strong> <code>=SUM(D2:D7)</code></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Cek total penting untuk memastikan seluruh baris ikut dirangkum.</p>
+
+
+
+<h2 class="wp-block-heading">Contoh Kasus: Kedai Sore</h2>
+
+
+
+<p class="wp-block-paragraph">Kedai Sore mencatat enam penjualan selama tiga hari.</p>
+
+
+
+<h3 class="wp-block-heading">Data Sumber</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Tanggal</th><th>Produk</th><th>Metode Bayar</th><th class="has-text-align-right" data-align="right">Penjualan (Rp)</th></tr></thead><tbody><tr><td>1 Nov</td><td>Kopi Susu</td><td>Tunai</td><td class="has-text-align-right" data-align="right">180.000</td></tr><tr><td>1 Nov</td><td>Teh</td><td>QRIS</td><td class="has-text-align-right" data-align="right">60.000</td></tr><tr><td>2 Nov</td><td>Roti</td><td>Tunai</td><td class="has-text-align-right" data-align="right">90.000</td></tr><tr><td>2 Nov</td><td>Kopi Susu</td><td>QRIS</td><td class="has-text-align-right" data-align="right">270.000</td></tr><tr><td>3 Nov</td><td>Teh</td><td>Tunai</td><td class="has-text-align-right" data-align="right">80.000</td></tr><tr><td>3 Nov</td><td>Kopi Susu</td><td>Tunai</td><td class="has-text-align-right" data-align="right">150.000</td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Rekap per Produk</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Produk</th><th class="has-text-align-right" data-align="right">Total (Rp)</th><th class="has-text-align-right" data-align="right">Porsi</th></tr></thead><tbody><tr><td>Kopi Susu</td><td class="has-text-align-right" data-align="right">600.000</td><td class="has-text-align-right" data-align="right">72,29%</td></tr><tr><td>Teh</td><td class="has-text-align-right" data-align="right">140.000</td><td class="has-text-align-right" data-align="right">16,87%</td></tr><tr><td>Roti</td><td class="has-text-align-right" data-align="right">90.000</td><td class="has-text-align-right" data-align="right">10,84%</td></tr><tr><td><strong>Total</strong></td><td class="has-text-align-right" data-align="right"><strong>830.000</strong></td><td class="has-text-align-right" data-align="right"><strong>100%</strong></td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Rekap Produk dan Metode Bayar</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Produk</th><th class="has-text-align-right" data-align="right">Tunai (Rp)</th><th class="has-text-align-right" data-align="right">QRIS (Rp)</th><th class="has-text-align-right" data-align="right">Total (Rp)</th></tr></thead><tbody><tr><td>Kopi Susu</td><td class="has-text-align-right" data-align="right">330.000</td><td class="has-text-align-right" data-align="right">270.000</td><td class="has-text-align-right" data-align="right">600.000</td></tr><tr><td>Teh</td><td class="has-text-align-right" data-align="right">80.000</td><td class="has-text-align-right" data-align="right">60.000</td><td class="has-text-align-right" data-align="right">140.000</td></tr><tr><td>Roti</td><td class="has-text-align-right" data-align="right">90.000</td><td class="has-text-align-right" data-align="right">0</td><td class="has-text-align-right" data-align="right">90.000</td></tr><tr><td><strong>Total</strong></td><td class="has-text-align-right" data-align="right"><strong>500.000</strong></td><td class="has-text-align-right" data-align="right"><strong>330.000</strong></td><td class="has-text-align-right" data-align="right"><strong>830.000</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">[Sisipkan Gambar: tangkapan layar panel PivotTable Fields dengan area Rows, Columns, dan Values]</p>
+
+
+
+<h3 class="wp-block-heading">Menyiapkan Data</h3>
+
+
+
+<p class="wp-block-paragraph">Ikuti aturan berikut:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Satu baris untuk satu transaksi.</li>
+
+
+
+<li>Setiap kolom memiliki judul unik.</li>
+
+
+
+<li>Tidak ada sel gabungan.</li>
+
+
+
+<li>Tidak ada subtotal di tengah data.</li>
+
+
+
+<li>Tanggal berbentuk tanggal, bukan teks.</li>
+
+
+
+<li>Angka tidak diketik dengan huruf &#8220;Rp&#8221;.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Ubah rentang menjadi tabel dengan <strong>Ctrl + T</strong>. Tabel membantu sumber PivotTable mengikuti penambahan baris.</p>
+
+
+
+<h3 class="wp-block-heading">Membuat PivotTable</h3>
+
+
+
+<h3 class="wp-block-heading">Pilih Data</h3>
+
+
+
+<p class="wp-block-paragraph">Klik salah satu sel dalam tabel. Buka menu <strong>Insert</strong>, lalu pilih <strong>PivotTable</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">Pilih lokasi lembar baru agar data sumber tetap bersih.</p>
+
+
+
+<h3 class="wp-block-heading">Susun Bidang</h3>
+
+
+
+<p class="wp-block-paragraph">Seret Produk ke Rows dan Penjualan ke Values. Pastikan perhitungannya <strong>Sum</strong>, bukan Count.</p>
+
+
+
+<p class="wp-block-paragraph">Untuk memisahkan metode bayar, seret Metode Bayar ke Columns.</p>
+
+
+
+<h3 class="wp-block-heading">Rapikan Angka</h3>
+
+
+
+<p class="wp-block-paragraph">Klik kanan nilai, pilih pengaturan format angka, lalu gunakan pemisah ribuan.</p>
+
+
+
+<p class="wp-block-paragraph">Ganti judul kolom agar mudah dipahami pembaca.</p>
+
+
+
+<h3 class="wp-block-heading">Perbarui Data</h3>
+
+
+
+<p class="wp-block-paragraph">Setelah menambah transaksi, klik kanan PivotTable dan pilih <strong>Refresh</strong>. Hasil tidak selalu berubah otomatis.</p>
+
+
+
+<h3 class="wp-block-heading">Trik Berguna</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Menampilkan porsi.</strong> Masukkan Penjualan dua kali ke Values. Atur salah satunya menjadi persentase dari total keseluruhan.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Mengelompokkan tanggal.</strong> Klik kanan tanggal lalu pilih Group untuk melihat per bulan atau kuartal.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Memakai Slicer.</strong> Tambahkan tombol penyaring metode bayar agar laporan mudah dipakai.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Melihat rincian.</strong> Klik dua kali sebuah angka untuk membuat lembar berisi baris pembentuknya.</p>
+
+
+
+<p class="wp-block-paragraph">Menu dapat sedikit berbeda antarversi Excel.</p>
+
+
+
+<h3 class="wp-block-heading">Membaca Hasil</h3>
+
+
+
+<p class="wp-block-paragraph">Kopi Susu menyumbang sekitar 72% penjualan. Itu belum berarti paling menguntungkan.</p>
+
+
+
+<p class="wp-block-paragraph">Tambahkan data harga pokok untuk menghitung margin. Produk dengan penjualan besar bisa memiliki margin tipis.</p>
+
+
+
+<p class="wp-block-paragraph">Tunai Rp500.000 dapat dicocokkan dengan hitungan laci. Transaksi QRIS dicocokkan dengan mutasi, dengan memperhatikan potongan dan waktu pencairan.</p>
+
+
+
+<h3 class="wp-block-heading">Memeriksa Kesalahan</h3>
+
+
+
+<p class="wp-block-paragraph">Jika muncul dua baris &#8220;Kopi Susu&#8221;, cari spasi tambahan atau ejaan berbeda.</p>
+
+
+
+<p class="wp-block-paragraph">Jika Values menampilkan jumlah transaksi, periksa apakah ada angka berbentuk teks atau sel kosong, lalu ubah pengaturan menjadi Sum.</p>
+
+
+
+<p class="wp-block-paragraph">Jika data baru tidak muncul, periksa sumber dan tekan Refresh.</p>
+
+
+
+<p class="wp-block-paragraph">Bandingkan total PivotTable dengan fungsi SUM pada data sumber.</p>
+
+
+
+<h3 class="wp-block-heading">Menjaga Data</h3>
+
+
+
+<p class="wp-block-paragraph">Simpan data mentah terpisah dari lembar rekap. Jangan mengetik angka langsung di PivotTable.</p>
+
+
+
+<p class="wp-block-paragraph">Hindari membagikan data pelanggan yang tidak diperlukan. Rincian di balik PivotTable dapat ikut tersimpan dalam file.</p>
+
+
+
+<p class="wp-block-paragraph">Buat cadangan sebelum perubahan besar.</p>
+
+
+
+<h3 class="wp-block-heading">Membuat Rekap Bulanan Tetap</h3>
+
+
+
+<p class="wp-block-paragraph">Susun satu file dengan lembar Data, Rekap, dan Cek. Tambahkan transaksi hanya di lembar Data.</p>
+
+
+
+<p class="wp-block-paragraph">Setiap akhir bulan, refresh rekap, cocokkan total, lalu simpan salinan sesuai periode.</p>
+
+
+
+<p class="wp-block-paragraph">Beri nama yang jelas, misalnya Rekap-Penjualan-2026-11. Nama konsisten memudahkan pencarian.</p>
+
+
+
+<h3 class="wp-block-heading">Mengembangkan Analisis</h3>
+
+
+
+<p class="wp-block-paragraph">Setelah data terkumpul lebih banyak, tambahkan kolom jumlah barang, harga pokok, atau cabang.</p>
+
+
+
+<p class="wp-block-paragraph">Jangan menambah kolom yang tidak akan dipakai. Data sederhana yang lengkap lebih berguna daripada formulir panjang yang sering dikosongkan.</p>
+
+
+
+<p class="wp-block-paragraph">Latih karyawan memilih kategori dari daftar dropdown.</p>
+
+
+
+<h3 class="wp-block-heading">Membandingkan Antarperiode</h3>
+
+
+
+<p class="wp-block-paragraph">PivotTable juga membantu melihat perubahan dari bulan ke bulan. Masukkan tanggal ke Columns, lalu kelompokkan berdasarkan bulan dan tahun.</p>
+
+
+
+<p class="wp-block-paragraph">Contoh berikut memakai angka Oktober sebagai ilustrasi tambahan.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Produk</th><th class="has-text-align-right" data-align="right">Oktober (Rp)</th><th class="has-text-align-right" data-align="right">November (Rp)</th><th class="has-text-align-right" data-align="right">Perubahan (Rp)</th></tr></thead><tbody><tr><td>Kopi Susu</td><td class="has-text-align-right" data-align="right">500.000</td><td class="has-text-align-right" data-align="right">600.000</td><td class="has-text-align-right" data-align="right">100.000</td></tr><tr><td>Teh</td><td class="has-text-align-right" data-align="right">160.000</td><td class="has-text-align-right" data-align="right">140.000</td><td class="has-text-align-right" data-align="right">(20.000)</td></tr><tr><td>Roti</td><td class="has-text-align-right" data-align="right">90.000</td><td class="has-text-align-right" data-align="right">90.000</td><td class="has-text-align-right" data-align="right">0</td></tr><tr><td><strong>Total</strong></td><td class="has-text-align-right" data-align="right"><strong>750.000</strong></td><td class="has-text-align-right" data-align="right"><strong>830.000</strong></td><td class="has-text-align-right" data-align="right"><strong>80.000</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Total naik Rp80.000, tetapi penjualan teh turun. Pemilik dapat memeriksa ketersediaan bahan, harga, atau perubahan selera pelanggan.</p>
+
+
+
+<p class="wp-block-paragraph">Bandingkan periode yang setara. Tiga hari penjualan tidak bisa disandingkan dengan satu bulan penuh.</p>
+
+
+
+<p class="wp-block-paragraph">Catat juga hari libur, promo, atau toko tutup sebagai konteks. Tanpa catatan itu, kenaikan dan penurunan mudah disalahartikan.</p>
+
+
+
+<p class="wp-block-paragraph">Simpan rekap tiap bulan dengan susunan sama agar tren setahun cepat terlihat.</p>
+
+
+
+<p class="wp-block-paragraph">Coba mulai dengan data penjualan minggu ini. Buat satu rekap per produk, cocokkan totalnya, lalu tambahkan kolom metode bayar.</p>
+
+
+
+<p class="wp-block-paragraph">Setelah terbiasa, Anda bisa mencoba Slicer dan pengelompokan tanggal tanpa merasa kewalahan. Latihan dengan data sendiri biasanya lebih cepat dipahami daripada contoh buatan.</p>
+
+
+
+<p class="wp-block-paragraph">Jika file dipakai bergantian, sepakati siapa yang menambah data dan siapa yang memeriksa rekap. Pembagian sederhana ini mencegah transaksi terinput dua kali.</p>
+
+
+
+<h2 class="wp-block-heading">Tips Praktis dan Kesalahan Umum</h2>
+
+
+
+<p class="wp-block-paragraph">Kesalahan yang sering terjadi:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Memakai sel gabungan.</li>
+
+
+
+<li>Lupa Refresh.</li>
+
+
+
+<li>Memakai Count untuk total.</li>
+
+
+
+<li>Menulis kategori tidak seragam.</li>
+
+
+
+<li>Menganggap omzet sebagai laba.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Tips praktisnya:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Gunakan tabel.</li>
+
+
+
+<li>Beri nama kolom singkat.</li>
+
+
+
+<li>Cek total.</li>
+
+
+
+<li>Simpan format dasar.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">FAQ: Pertanyaan Sering Diajukan</h2>
+
+
+
+<h3 class="wp-block-heading">Apakah PivotTable mengubah data asli?</h3>
+
+
+
+<p class="wp-block-paragraph">Tidak. Ia merangkum data sumber tanpa mengubah transaksinya.</p>
+
+
+
+<h3 class="wp-block-heading">Bisakah dipakai di Google Sheets?</h3>
+
+
+
+<p class="wp-block-paragraph">Google Sheets memiliki tabel pivot dengan cara pengaturan yang sedikit berbeda.</p>
+
+
+
+<h3 class="wp-block-heading">Apakah perlu menguasai rumus rumit?</h3>
+
+
+
+<p class="wp-block-paragraph">Tidak untuk rekap dasar. Anda cukup menyiapkan data dengan rapi.</p>
+
+
+
+<h2 class="wp-block-heading">Kesimpulan</h2>
+
+
+
+<p class="wp-block-paragraph">PivotTable mempercepat rekap penjualan bila data tersusun benar. Selalu refresh dan cocokkan total sebelum memakai hasilnya.</p>
+
+
+
+<p class="wp-block-paragraph">Mulai dari <a href="/pembukuan-excel-sederhana/">Pembukuan Excel Sederhana</a>. Rekap apa yang paling sering Anda buat? Tulis di kolom komentar.</p>
+
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/pivottable-excel-trik-rekap-penjualan-dalam-hitungan-menit/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
