@@ -1,4 +1,146 @@
-document.getElementById('displayName').innerText = name;
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akun Saya - CatatKu (CostPedia)</title>
+    <style>
+        :root { --primary: #2563eb; --primary-dark: #1e40af; --bg: #f3f4f6; --text: #1f2937; --white: #ffffff; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        
+        /* Header */
+        header { background: var(--white); border-bottom: 1px solid #e5e7eb; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: 800; font-size: 1.25rem; color: var(--primary); text-decoration: none; }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: #4b5563; font-size: 0.95rem; }
+        .nav-links a:hover { color: var(--primary); }
+
+        /* Layout */
+        .container { max-width: 1000px; margin: 30px auto; padding: 0 20px; display: grid; grid-template-columns: 250px 1fr; gap: 30px; }
+        
+        /* Sidebar */
+        .sidebar { background: var(--white); padding: 20px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); height: fit-content; }
+        .user-mini { text-align: center; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #e5e7eb; }
+        .avatar { width: 60px; height: 60px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold; margin: 0 auto 10px; }
+        .menu-item { display: block; padding: 10px; color: #4b5563; text-decoration: none; border-radius: 6px; margin-bottom: 5px; }
+        .menu-item.active, .menu-item:hover { background: #eff6ff; color: var(--primary); font-weight: 600; }
+
+        /* Main Content */
+        .main-content { background: var(--white); padding: 30px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        h2 { margin-bottom: 20px; color: var(--primary-dark); border-bottom: 2px solid #e5e7eb; padding-bottom: 10px; }
+        
+        /* Form & Table */
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 500; font-size: 0.9rem; }
+        .form-group input { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 1rem; }
+        .btn { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+        .btn:hover { background: var(--primary-dark); }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { text-align: left; padding: 12px; border-bottom: 1px solid #e5e7eb; font-size: 0.95rem; }
+        th { background: #f9fafb; color: #6b7280; font-weight: 600; }
+        .badge { background: #d1fae5; color: #065f46; padding: 4px 8px; border-radius: 12px; font-size: 0.8rem; font-weight: 600; }
+
+        /* Footer (Sesuai Blueprint) */
+        footer { text-align: center; padding: 40px 20px; color: #6b7280; font-size: 0.9rem; border-top: 1px solid #e5e7eb; margin-top: 40px; background: var(--white); }
+        .footer-links a { color: #6b7280; margin: 0 10px; text-decoration: none; }
+        .footer-links a:hover { color: var(--primary); }
+        .disclaimer { margin-top: 15px; font-size: 0.85rem; color: #9ca3af; font-style: italic; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+        @media (max-width: 768px) {
+            .container { grid-template-columns: 1fr; }
+            .sidebar { display: flex; overflow-x: auto; gap: 10px; padding: 10px; }
+            .user-mini { display: none; }
+            .menu-item { white-space: nowrap; margin-bottom: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">CatatKu <span style="font-weight:400; color:#6b7280;">| CostPedia</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Mode Belajar</a>
+            <a href="akun.html" style="color: var(--primary); font-weight: 600;">Akun Saya</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="user-mini">
+                <div class="avatar">U</div>
+                <h3 id="displayName">Pengguna</h3>
+                <p style="font-size: 0.85rem; color: #6b7280;">Member sejak 2026</p>
+            </div>
+            <a href="#profil" class="menu-item active" onclick="showTab('profil')">👤 Profil Saya</a>
+            <a href="#riwayat" class="menu-item" onclick="showTab('riwayat')">📊 Riwayat Perhitungan</a>
+            <a href="index.html" class="menu-item" style="color: #dc2626;">🚪 Keluar</a>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Tab Profil -->
+            <div id="tab-profil">
+                <h2>Pengaturan Profil</h2>
+                <form id="profileForm" onsubmit="saveProfile(event)">
+                    <div class="form-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" id="inputName" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Alamat Email</label>
+                        <input type="email" id="inputEmail" placeholder="contoh@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Jenis Usaha (Opsional)</label>
+                        <input type="text" id="inputBusiness" placeholder="Misal: Coffee Shop, Warung, dll">
+                    </div>
+                    <button type="submit" class="btn">Simpan Perubahan</button>
+                </form>
+            </div>
+
+            <!-- Tab Riwayat (Hidden by default) -->
+            <div id="tab-riwayat" style="display: none;">
+                <h2>Riwayat Perhitungan Tersimpan</h2>
+                <p style="color: #6b7280; margin-bottom: 15px;">Data ini disimpan secara lokal di peramban Anda.</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tanggal</th>
+                            <th>Jenis Perhitungan</th>
+                            <th>Nama Usaha</th>
+                            <th>Hasil</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyTableBody">
+                        <!-- Data akan diisi oleh JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#kontak">Instagram</a> · 
+            <a href="#kontak">TikTok</a> · 
+            <a href="#kontak">Email</a>
+        </div>
+        <p style="margin-top: 10px;">© 2026 CatatKu (CostPedia) — Akuntansi Dalam Praktik</p>
+        <p class="disclaimer">Konten bersifat edukasi dan memakai data rekaan, bukan nasihat pajak atau keuangan profesional. Versi percontohan: data tersimpan di peramban.</p>
+    </footer>
+
+    <script>
+        // Simulasi Penyimpanan di Peramban (LocalStorage) sesuai Blueprint
+        function loadProfile() {
+            const name = localStorage.getItem('catatku_name') || 'Pengguna Baru';
+            const email = localStorage.getItem('catatku_email') || '';
+            const business = localStorage.getItem('catatku_business') || '';
+            
+            document.getElementById('displayName').innerText = name;
             document.getElementById('inputName').value = name === 'Pengguna Baru' ? '' : name;
             document.getElementById('inputEmail').value = email;
             document.getElementById('inputBusiness').value = business;
@@ -30,7 +172,7 @@ document.getElementById('displayName').innerText = name;
 
         function loadHistory() {
             const tbody = document.getElementById('historyTableBody');
-            tbody.innerHTML = mockHistory.map(row => 
+            tbody.innerHTML = mockHistory.map(row => `
                 <tr>
                     <td>${row.date}</td>
                     <td>${row.type}</td>
@@ -38,7 +180,7 @@ document.getElementById('displayName').innerText = name;
                     <td><strong>${row.result}</strong></td>
                     <td><span class="badge">${row.status}</span></td>
                 </tr>
-            ).join('');
+            `).join('');
         }
 
         window.onload = () => {
