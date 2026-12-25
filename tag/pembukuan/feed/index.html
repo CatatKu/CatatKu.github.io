@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>pembukuan &#8211; CatatKu</title>
+	<atom:link href="https://catatku.github.io/tag/pembukuan/feed/" rel="self" type="application/rss+xml" />
+	<link>https://catatku.github.io/</link>
+	<description>Akuntansi Dalam Praktik</description>
+	<lastBuildDate>Wed, 09 Dec 2026 07:34:59 +0000</lastBuildDate>
+	<language>id</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://catatku.github.io/wp-content/uploads/2026/11/6305225820229800938-removebg-preview.png</url>
+	<title>pembukuan &#8211; CatatKu</title>
+	<link>https://catatku.github.io/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>7 Rumus Excel untuk Akuntansi yang Wajib Dikuasai Pemula</title>
+		<link>https://catatku.github.io/7-rumus-excel-untuk-akuntansi-yang-wajib-dikuasai-pemula/</link>
+					<comments>https://catatku.github.io/7-rumus-excel-untuk-akuntansi-yang-wajib-dikuasai-pemula/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 07:34:35 +0000</pubDate>
+				<category><![CDATA[Tips & Trik]]></category>
+		<category><![CDATA[Excel akuntansi]]></category>
+		<category><![CDATA[pembukuan]]></category>
+		<category><![CDATA[rumus Excel]]></category>
+		<category><![CDATA[SUMIF]]></category>
+		<category><![CDATA[VLOOKUP]]></category>
+		<guid isPermaLink="false">http://localhost/akuntansikita/wordpress-7.0.4-id_ID/?p=374</guid>
+
+					<description><![CDATA[Kuasai 7 rumus Excel untuk akuntansi seperti SUMIF, VLOOKUP, dan IF. Lengkap dengan contoh tabel agar pembukuan lebih cepat dan minim salah hitung.]]></description>
+										<content:encoded><![CDATA[
+<p>Menghitung manual satu per satu itu melelahkan. Kamu juga rawan salah ketik, apalagi ketika data transaksi mencapai ratusan baris. Di sinilah Excel menjadi penyelamat.</p>
+<p>Dengan beberapa <strong>rumus Excel untuk akuntansi</strong>, pekerjaan pembukuan bisa selesai dalam hitungan menit. Mahasiswa dan pemilik usaha kecil sama-sama diuntungkan, karena laporan lebih cepat dan lebih akurat.</p>
+<p>Artikel ini membahas tujuh rumus yang paling sering dipakai, contoh tabel transaksi, serta trik agar file Excel-mu rapi.</p>
+<h2>Pengertian dan Konsep Dasar Excel dalam Akuntansi</h2>
+<p><strong>Microsoft Excel</strong> adalah aplikasi lembar kerja yang membantu menghitung dan merapikan data. Dalam akuntansi, Excel biasa dipakai untuk mencatat transaksi, menyusun buku besar sederhana, dan membuat laporan keuangan.</p>
+<p>Aplikasi sejenis seperti Google Sheets juga memakai rumus yang hampir sama. Jadi, ilmu yang kamu pelajari bisa dipakai di mana saja.</p>
+<p>Sebelum masuk rumus, biasakan dua hal ini:</p>
+<ul>
+<li><strong>Satu baris satu transaksi.</strong> Jangan menggabungkan beberapa transaksi dalam satu baris.</li>
+<li><strong>Satu kolom satu jenis data.</strong> Misalnya kolom tanggal, kolom akun, dan kolom jumlah dipisahkan.</li>
+</ul>
+<p>Struktur data yang rapi membuat rumus bekerja dengan benar dan memudahkan pembuatan tabel pivot.</p>
+<h2>7 Rumus Penting untuk Akuntansi</h2>
+<p>Berikut daftar rumus yang sebaiknya kamu kuasai.</p>
+<ol>
+<li><strong>SUM.</strong> Menjumlahkan sekumpulan angka. Contoh: <code>=SUM(C2:C10)</code>.</li>
+<li><strong>SUMIF.</strong> Menjumlahkan angka berdasarkan satu syarat. Contoh: <code>=SUMIF(B2:B10;"Penjualan";C2:C10)</code>.</li>
+<li><strong>IF.</strong> Memberi hasil berbeda sesuai kondisi. Contoh: <code>=IF(D2&gt;=0;"Laba";"Rugi")</code>.</li>
+<li><strong>VLOOKUP atau XLOOKUP.</strong> Mencari data dari tabel lain, misalnya nama akun dari kode akun.</li>
+<li><strong>ROUND.</strong> Membulatkan angka agar sesuai nilai rupiah. Contoh: <code>=ROUND(C2*0,11;0)</code>.</li>
+<li><strong>SUBTOTAL.</strong> Menjumlahkan data yang sedang difilter.</li>
+<li><strong>Tabel Pivot.</strong> Merangkum data transaksi menjadi laporan per akun atau per bulan.</li>
+</ol>
+<p>Catatan: pemisah rumus (koma atau titik koma) tergantung pengaturan regional komputermu. Di Indonesia, banyak komputer memakai titik koma.</p>
+<p><p class="placeholder">[Sisipkan Gambar: tangkapan layar lembar kerja Excel berisi tabel transaksi dan hasil rumus SUMIF]</p></p>
+<h2>Contoh Kasus dan Simulasi Penggunaan Rumus</h2>
+<p>Bayangkan <strong>Toko Kelontong Berkah</strong> mencatat lima transaksi dalam satu minggu di Excel.</p>
+<figure class="wp-block-table"><table>
+<thead>
+<tr>
+<th>Baris</th>
+<th>Tanggal</th>
+<th>Akun</th>
+<th style="text-align: right;">Jumlah (Rp)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>1 Nov</td>
+<td>Penjualan</td>
+<td style="text-align: right;">500.000</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2 Nov</td>
+<td>Beban listrik</td>
+<td style="text-align: right;">200.000</td>
+</tr>
+<tr>
+<td>4</td>
+<td>3 Nov</td>
+<td>Penjualan</td>
+<td style="text-align: right;">750.000</td>
+</tr>
+<tr>
+<td>5</td>
+<td>4 Nov</td>
+<td>Beban gaji</td>
+<td style="text-align: right;">1.000.000</td>
+</tr>
+<tr>
+<td>6</td>
+<td>5 Nov</td>
+<td>Penjualan</td>
+<td style="text-align: right;">300.000</td>
+</tr>
+</tbody>
+</table></figure>
+<p>Sekarang kita pakai rumus untuk mendapatkan ringkasan.</p>
+<p><strong>1. Total penjualan dengan SUMIF.</strong> Rumusnya <code>=SUMIF(C2:C6;"Penjualan";D2:D6)</code>. Hasilnya: 500.000 + 750.000 + 300.000 = <strong>Rp1.550.000</strong>.</p>
+<p><strong>2. Total beban dengan SUM.</strong> Beban terdiri dari listrik dan gaji. Rumusnya <code>=D3+D5</code> atau <code>=SUMIF(C2:C6;"Beban*";D2:D6)</code>. Tanda bintang berarti semua akun berawalan kata Beban. Hasilnya: 200.000 + 1.000.000 = <strong>Rp1.200.000</strong>.</p>
+<p><strong>3. Laba dengan pengurangan.</strong> Jika total penjualan ada di sel F2 dan total beban di sel F3, rumusnya <code>=F2-F3</code>. Hasilnya <strong>Rp350.000</strong>.</p>
+<p><strong>4. Keterangan laba atau rugi dengan IF.</strong> Jika laba ada di sel F4, tulis <code>=IF(F4&gt;=0;"Laba";"Rugi")</code>. Karena Rp350.000 positif, hasilnya adalah <strong>Laba</strong>.</p>
+<p><strong>5. Pajak final 0,5 persen dengan ROUND.</strong> Rumusnya <code>=ROUND(1550000*0,005;0)</code>. Hasilnya <strong>Rp7.750</strong>. Pastikan tarif dan ketentuan sesuai peraturan pajak terbaru yang berlaku.</p>
+<p>Kelebihannya, ketika kamu mengganti angka transaksi, semua hasil langsung berubah. Kamu tidak perlu menghitung ulang dari awal.</p>
+<p>Untuk transaksi yang lebih banyak, gunakan <strong>tabel pivot</strong>. Pilih data, buka menu Insert, lalu pilih PivotTable. Masukkan kolom Akun ke baris dan kolom Jumlah ke nilai. Dalam beberapa klik, kamu mendapat ringkasan per akun.</p>
+<p>Kamu juga bisa menggunakan <strong>VLOOKUP</strong> untuk menghubungkan kode akun dengan nama akun. Contohnya, kamu punya daftar akun terpisah dengan kode 4-001 untuk Penjualan. Ketika kamu mengetik kode di tabel transaksi, nama akun muncul otomatis. Cara ini menghindari salah ketik nama akun.</p>
+<h2>Tips Praktis dan Kesalahan Umum Memakai Excel untuk Akuntansi</h2>
+<p>Terapkan tips berikut agar file Excel-mu aman dan rapi.</p>
+<ul>
+<li><strong>Gunakan Data Validation.</strong> Buat daftar pilihan akun agar penulisan seragam.</li>
+<li><strong>Gunakan Freeze Panes.</strong> Kunci baris judul supaya tetap terlihat saat menggulir.</li>
+<li><strong>Format angka sebagai Akuntansi atau Number.</strong> Hindari angka yang tersimpan sebagai teks.</li>
+<li><strong>Beri nama sheet yang jelas.</strong> Contoh: Transaksi, Buku Besar, Laporan.</li>
+<li><strong>Simpan cadangan.</strong> Salin file setiap akhir bulan atau simpan di penyimpanan awan.</li>
+<li><strong>Lindungi sel rumus.</strong> Kunci sel agar tidak terhapus tidak sengaja.</li>
+<li><strong>Cek hasil dengan kalkulator.</strong> Uji beberapa angka secara acak untuk memastikan rumus benar.</li>
+</ul>
+<p>Kesalahan yang sering terjadi:</p>
+<ul>
+<li>Mengetik angka langsung di dalam rumus. Sebaiknya rujuk sel agar mudah diperbarui.</li>
+<li>Memakai spasi tambahan pada nama akun, sehingga SUMIF tidak menemukan data.</li>
+<li>Menggabungkan sel (<em>merge cells</em>) pada tabel data, sehingga pivot gagal.</li>
+<li>Tidak mengunci referensi sel dengan tanda dolar saat menyalin rumus.</li>
+</ul>
+<h3>Contoh Template Sederhana yang Bisa Kamu Buat</h3>
+<p>Setelah memahami rumus, buat satu file Excel dengan tiga lembar kerja berikut.</p>
+<ol>
+<li><strong>Sheet Akun.</strong> Berisi daftar kode dan nama akun, misalnya 1-001 Kas, 4-001 Penjualan, dan 5-001 Beban Gaji.</li>
+<li><strong>Sheet Transaksi.</strong> Kolomnya tanggal, kode akun, nama akun (diisi VLOOKUP), keterangan, debit, dan kredit.</li>
+<li><strong>Sheet Laporan.</strong> Berisi ringkasan penjualan, beban, dan laba yang diambil dengan SUMIF.</li>
+</ol>
+<p>Dengan struktur ini, kamu cukup mengetik tanggal, kode akun, dan nominal. Nama akun terisi otomatis, dan laporan ikut berubah. Kamu juga bisa menambahkan grafik batang untuk membandingkan penjualan per bulan.</p>
+<p>Jangan lupa menguji templatenya. Masukkan tiga atau empat transaksi percobaan, lalu cek apakah total debit sama dengan total kredit. Jika tidak sama, periksa kembali rumus dan nominal yang kamu ketik.</p>
+<p>Setelah template stabil, simpan sebagai file master. Setiap bulan baru, salin file itu dan hapus data transaksi lama, sehingga rumusnya tetap utuh.</p>
+<h3>Pintasan Keyboard yang Mempercepat Pekerjaan</h3>
+<p>Selain rumus, beberapa pintasan keyboard menghemat banyak waktu.</p>
+<ul>
+<li><strong>Ctrl + Shift + L:</strong> menyalakan filter data.</li>
+<li><strong>Ctrl + T:</strong> mengubah data menjadi tabel otomatis.</li>
+<li><strong>Alt + =:</strong> menjumlahkan angka dengan cepat.</li>
+<li><strong>F4:</strong> mengunci referensi sel dengan tanda dolar.</li>
+<li><strong>Ctrl + Panah:</strong> melompat ke ujung data.</li>
+</ul>
+<p>Latih pintasan ini secara bertahap. Dalam beberapa minggu, kecepatan kerjamu meningkat dan pekerjaan pembukuan terasa lebih ringan.</p>
+<h2>FAQ: Pertanyaan Sering Diajukan</h2>
+<p><strong>Apakah Google Sheets bisa menggantikan Excel?</strong>
+Bisa untuk kebutuhan dasar. Rumus seperti SUMIF, IF, dan VLOOKUP tersedia, dan kamu bisa berbagi file dengan mudah.</p>
+<p><strong>Mana yang lebih baik, VLOOKUP atau XLOOKUP?</strong>
+XLOOKUP lebih fleksibel dan lebih mudah dipakai. Namun, VLOOKUP masih banyak dipakai pada file lama.</p>
+<p><strong>Apakah Excel cukup untuk pembukuan UMKM?</strong>
+Untuk usaha kecil, cukup. Jika transaksi mulai banyak, pertimbangkan aplikasi akuntansi khusus.</p>
+<h2>Kesimpulan</h2>
+<p>Rumus SUM, SUMIF, IF, VLOOKUP, ROUND, SUBTOTAL, dan tabel pivot sudah cukup untuk menangani sebagian besar pekerjaan pembukuan. Rapikan data sejak awal, lalu biarkan Excel yang menghitung.</p>
+<p>Cobalah contoh tabel di atas di komputermu. Punya rumus favorit lain? Bagikan di kolom komentar, dan baca juga artikel tentang cara belajar akuntansi untuk pemula.</p>
+</article></body></html>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/7-rumus-excel-untuk-akuntansi-yang-wajib-dikuasai-pemula/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Chart of Accounts UMKM: Contoh Kode Akun Lengkap</title>
+		<link>https://catatku.github.io/chart-of-accounts-umkm-contoh-kode-akun-lengkap/</link>
+					<comments>https://catatku.github.io/chart-of-accounts-umkm-contoh-kode-akun-lengkap/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 10:18:36 +0000</pubDate>
+				<category><![CDATA[Akuntansi UMKM]]></category>
+		<category><![CDATA[bagan akun]]></category>
+		<category><![CDATA[chart of accounts]]></category>
+		<category><![CDATA[kode akun]]></category>
+		<category><![CDATA[pembukuan]]></category>
+		<guid isPermaLink="false">http://localhost/akuntansikita/wordpress-7.0.4-id_ID/?p=233</guid>
+
+					<description><![CDATA[Bagan akun mengelompokkan transaksi secara konsisten dengan kode dan aturan yang jelas agar laporan mudah dibaca dan dibandingkan, tanpa harus terlalu banyak atau terlalu sedikit akun. 
+]]></description>
+										<content:encoded><![CDATA[
+
+<p class="wp-block-paragraph">Biaya kantong plastik hari ini masuk &#8220;perlengkapan&#8221;, besok masuk &#8220;lain-lain&#8221;. Laporan bulanan pun sulit dibandingkan.</p>
+
+
+
+<p class="wp-block-paragraph">Chart of accounts UMKM mencegah masalah tersebut. Artikel ini menunjukkan cara memberi nama, kode, dan aturan pemakaian akun.</p>
+
+
+
+<h2 class="wp-block-heading">Pengertian dan Konsep Dasar Chart of Accounts UMKM</h2>
+
+
+
+<p class="wp-block-paragraph">Chart of accounts atau bagan akun adalah daftar akun yang dipakai untuk mengelompokkan transaksi.</p>
+
+
+
+<p class="wp-block-paragraph">Setiap akun menampung transaksi sejenis. Kode membantu pencarian, pengurutan, dan pemindahan data ke laporan.</p>
+
+
+
+<p class="wp-block-paragraph">SAK EMKM tidak menetapkan nomor kode akun. Anda dapat merancangnya sesuai kebutuhan, selama penyajian laporan memenuhi standar.</p>
+
+
+
+<h3 class="wp-block-heading">Ringkas tetapi Cukup</h3>
+
+
+
+<p class="wp-block-paragraph">Terlalu sedikit akun membuat biaya penting tersembunyi. Terlalu banyak akun membuat pencatat bingung.</p>
+
+
+
+<p class="wp-block-paragraph">Buat akun terpisah jika informasinya akan dipakai untuk keputusan atau pelaporan.</p>
+
+
+
+<h2 class="wp-block-heading">Komponen Penting</h2>
+
+
+
+<p class="wp-block-paragraph">Salah satu pola kode adalah sebagai berikut:</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Kode awal</th><th>Kelompok</th><th>Saldo normal</th><th>Laporan</th></tr></thead><tbody><tr><td>1</td><td>Aset</td><td>Debit</td><td>Posisi keuangan</td></tr><tr><td>2</td><td>Liabilitas</td><td>Kredit</td><td>Posisi keuangan</td></tr><tr><td>3</td><td>Ekuitas</td><td>Kredit</td><td>Posisi keuangan</td></tr><tr><td>4</td><td>Pendapatan</td><td>Kredit</td><td>Laba rugi</td></tr><tr><td>5</td><td>Beban pokok penjualan</td><td>Debit</td><td>Laba rugi</td></tr><tr><td>6</td><td>Beban usaha</td><td>Debit</td><td>Laba rugi</td></tr><tr><td>7</td><td>Pendapatan dan beban lain</td><td>Sesuai jenis</td><td>Laba rugi</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Prive merupakan pengurang ekuitas dan bersaldo normal debit. Akumulasi penyusutan merupakan pengurang aset dan bersaldo normal kredit.</p>
+
+
+
+<p class="wp-block-paragraph">Langkah menyusunnya:</p>
+
+
+
+<ol class="wp-block-list">
+<li>Daftar transaksi yang sering terjadi.</li>
+
+
+
+<li>Kelompokkan menurut unsur laporan.</li>
+
+
+
+<li>Beri nama yang jelas.</li>
+
+
+
+<li>Beri kode dengan jarak untuk tambahan akun.</li>
+
+
+
+<li>Tulis aturan pemakaian dan uji dengan transaksi nyata.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">[Sisipkan Gambar: pohon kelompok akun dari aset sampai beban]</p>
+
+
+
+<h2 class="wp-block-heading">Contoh Kasus dan Simulasi</h2>
+
+
+
+<p class="wp-block-paragraph">Toko Berkah adalah toko kelontong fiktif yang menjual tunai dan kredit kepada pelanggan tetap.</p>
+
+
+
+<h3 class="wp-block-heading">Bagan Akun Toko Berkah</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Kode</th><th>Nama akun</th><th>Isi</th></tr></thead><tbody><tr><td>1-110</td><td>Kas toko</td><td>Uang di laci</td></tr><tr><td>1-120</td><td>Bank usaha</td><td>Saldo rekening</td></tr><tr><td>1-130</td><td>Piutang usaha</td><td>Tagihan pelanggan</td></tr><tr><td>1-140</td><td>Persediaan barang</td><td>Barang untuk dijual</td></tr><tr><td>1-150</td><td>Perlengkapan</td><td>Kantong dan kertas struk</td></tr><tr><td>1-210</td><td>Peralatan</td><td>Rak dan lemari pendingin</td></tr><tr><td>1-211</td><td>Akumulasi penyusutan</td><td>Pengurang peralatan</td></tr><tr><td>2-110</td><td>Utang usaha</td><td>Tagihan pemasok</td></tr><tr><td>2-210</td><td>Utang bank</td><td>Pinjaman</td></tr><tr><td>3-110</td><td>Modal pemilik</td><td>Setoran modal</td></tr><tr><td>3-120</td><td>Saldo laba</td><td>Laba yang tertahan</td></tr><tr><td>3-130</td><td>Prive</td><td>Pengambilan pemilik</td></tr><tr><td>4-110</td><td>Penjualan</td><td>Hasil penjualan barang</td></tr><tr><td>5-110</td><td>Beban pokok penjualan</td><td>Biaya barang terjual</td></tr><tr><td>6-110</td><td>Beban gaji</td><td>Upah karyawan</td></tr><tr><td>6-120</td><td>Beban listrik</td><td>Pemakaian listrik</td></tr><tr><td>6-130</td><td>Beban perlengkapan</td><td>Perlengkapan terpakai</td></tr><tr><td>6-140</td><td>Beban penyusutan</td><td>Penyusutan peralatan</td></tr><tr><td>7-110</td><td>Beban bunga</td><td>Bunga pinjaman</td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Penerapan pada Transaksi</h3>
+
+
+
+<p class="wp-block-paragraph">Contoh berikut mencatat persediaan dengan metode perpetual, yaitu stok diperbarui setiap kali barang masuk atau keluar.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Transaksi</th><th>Debit</th><th>Kredit</th><th>Jumlah (Rp)</th></tr></thead><tbody><tr><td>Beli barang secara kredit</td><td>1-140</td><td>2-110</td><td>5.000.000</td></tr><tr><td>Jual tunai</td><td>1-110</td><td>4-110</td><td>3.000.000</td></tr><tr><td>Keluarkan harga pokok</td><td>5-110</td><td>1-140</td><td>2.200.000</td></tr><tr><td>Beli kantong plastik</td><td>1-150</td><td>1-110</td><td>200.000</td></tr><tr><td>Pakai kantong plastik</td><td>6-130</td><td>1-150</td><td>150.000</td></tr><tr><td>Bayar pemasok dari bank</td><td>2-110</td><td>1-120</td><td>2.000.000</td></tr><tr><td>Pemilik mengambil uang</td><td>3-130</td><td>1-110</td><td>500.000</td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Pengaruh ke Laporan</h3>
+
+
+
+<p class="wp-block-paragraph">Dari transaksi tersebut, penjualan Rp3.000.000 dan beban pokok Rp2.200.000 menghasilkan laba kotor Rp800.000.</p>
+
+
+
+<p class="wp-block-paragraph">Setelah beban perlengkapan Rp150.000, laba menjadi Rp650.000. Contoh ini belum memasukkan gaji, listrik, dan penyusutan.</p>
+
+
+
+<p class="wp-block-paragraph">Utang usaha dari transaksi ini tersisa Rp3.000.000. Prive tidak memengaruhi laba.</p>
+
+
+
+<h3 class="wp-block-heading">Aturan Pemakaian Akun</h3>
+
+
+
+<p class="wp-block-paragraph">Tuliskan contoh transaksi pada setiap akun. Misalnya, kantong plastik masuk perlengkapan, sedangkan barang dagangan masuk persediaan.</p>
+
+
+
+<p class="wp-block-paragraph">Tentukan kapan peralatan dicatat sebagai aset. Kebijakan tersebut harus mempertimbangkan masa manfaat dan materialitas, lalu diterapkan konsisten.</p>
+
+
+
+<p class="wp-block-paragraph">Untuk pembayaran digital, tambahkan akun dana belum cair jika uang baru masuk ke rekening beberapa hari kemudian.</p>
+
+
+
+<h3 class="wp-block-heading">Kapan Menambah Akun?</h3>
+
+
+
+<p class="wp-block-paragraph">Tambahkan akun saat usaha memiliki transaksi baru yang rutin atau bernilai besar. Contohnya komisi pesan antar setelah toko memakai platform daring.</p>
+
+
+
+<p class="wp-block-paragraph">Beri kode di antara nomor yang tersedia. Hindari mengubah kode lama karena data historis dapat tercampur.</p>
+
+
+
+<p class="wp-block-paragraph">Jika akun tidak lagi dipakai, nonaktifkan. Jangan hapus akun yang masih memiliki riwayat transaksi.</p>
+
+
+
+<h2 class="wp-block-heading">Tips Praktis dan Kesalahan Umum</h2>
+
+
+
+<ul class="wp-block-list">
+<li>Gunakan satu nama untuk satu jenis transaksi.</li>
+
+
+
+<li>Batasi pemakaian akun lain-lain.</li>
+
+
+
+<li>Jangan mencampur utang dengan beban.</li>
+
+
+
+<li>Pisahkan rekening dan akun pribadi.</li>
+
+
+
+<li>Tinjau akun yang jarang dipakai setiap tahun.</li>
+
+
+
+<li>Berikan daftar yang sama kepada semua pencatat.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">FAQ</h2>
+
+
+
+<h3 class="wp-block-heading">Berapa jumlah akun yang ideal?</h3>
+
+
+
+<p class="wp-block-paragraph">Tidak ada angka baku. Jumlahnya mengikuti jenis transaksi dan kebutuhan informasi usaha.</p>
+
+
+
+<h3 class="wp-block-heading">Apakah kode akun wajib memakai tanda hubung?</h3>
+
+
+
+<p class="wp-block-paragraph">Tidak. Format kode adalah pilihan usaha. Yang penting adalah konsistensinya.</p>
+
+
+
+<h3 class="wp-block-heading">Bisakah bagan akun disalin dari usaha lain?</h3>
+
+
+
+<p class="wp-block-paragraph">Bisa sebagai acuan awal. Sesuaikan dengan transaksi usaha Anda sebelum dipakai.</p>
+
+
+
+<h2 class="wp-block-heading">Kesimpulan</h2>
+
+
+
+<p class="wp-block-paragraph">Mulai dengan akun yang benar-benar dibutuhkan, beri aturan isi, lalu uji dengan transaksi. Pertahankan kode agar data dapat dibandingkan.</p>
+
+
+
+<p class="wp-block-paragraph">Akun apa yang masih membingungkan? Tulis di komentar. Baca juga panduan siklus akuntansi UMKM.</p>
+
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/chart-of-accounts-umkm-contoh-kode-akun-lengkap/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Dasar Akrual dan Dasar Kas: Beda dan Contohnya</title>
+		<link>https://catatku.github.io/dasar-akrual-dan-dasar-kas-beda-dan-contohnya/</link>
+					<comments>https://catatku.github.io/dasar-akrual-dan-dasar-kas-beda-dan-contohnya/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 10:16:02 +0000</pubDate>
+				<category><![CDATA[Akuntansi UMKM]]></category>
+		<category><![CDATA[akrual]]></category>
+		<category><![CDATA[basis kas]]></category>
+		<category><![CDATA[pembukuan]]></category>
+		<category><![CDATA[SAK EMKM]]></category>
+		<guid isPermaLink="false">http://localhost/akuntansikita/wordpress-7.0.4-id_ID/?p=231</guid>
+
+					<description><![CDATA[Dasar kas mencatat arus masuk dan keluar uang, sedangkan dasar akrual mengakui pendapatan dan beban saat transaksi atau kejadian terjadi (sesuai SAK EMKM). Keduanya perlu dipahami dan direkonsiliasi karena saldo kas defisit tidak selalu berarti usaha merugi. 
+]]></description>
+										<content:encoded><![CDATA[
+
+<p class="wp-block-paragraph">Usaha katering Anda menerima banyak pesanan, tetapi catatan kas menunjukkan minus. Apakah usaha itu rugi?</p>
+
+
+
+<p class="wp-block-paragraph">Jawabannya bergantung pada cara pencatatan. Artikel ini membandingkan dasar akrual dan dasar kas dengan data yang sama.</p>
+
+
+
+<h2 class="wp-block-heading">Pengertian dan Konsep Dasar Akrual dan Dasar Kas</h2>
+
+
+
+<p class="wp-block-paragraph">Dasar kas mencatat penghasilan saat uang diterima dan biaya saat uang dibayar. Fokusnya adalah perpindahan kas.</p>
+
+
+
+<p class="wp-block-paragraph">Dasar akrual mencatat pendapatan saat hak atas pembayaran timbul dan beban saat terjadi. Waktu pembayaran tidak menentukan periodenya.</p>
+
+
+
+<p class="wp-block-paragraph">SAK EMKM memakai dasar akrual untuk menyusun laporan keuangan. Catatan kas tetap diperlukan untuk memantau uang.</p>
+
+
+
+<h3 class="wp-block-heading">Mengapa Periode Pengakuan Penting?</h3>
+
+
+
+<p class="wp-block-paragraph">Laba bulanan seharusnya mempertemukan pendapatan dengan pengorbanan pada periode yang sama.</p>
+
+
+
+<p class="wp-block-paragraph">Jika sewa setahun dibebankan seluruhnya pada Juni, bulan itu tampak buruk. Sebelas bulan berikutnya tampak terlalu baik.</p>
+
+
+
+<p class="wp-block-paragraph">Pemilik dapat salah menilai harga, jumlah karyawan, atau kemampuan membuka cabang.</p>
+
+
+
+<h2 class="wp-block-heading">Komponen dan Rumus Penting</h2>
+
+
+
+<p class="wp-block-paragraph">Lima pos berikut muncul karena dasar akrual:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Piutang: pendapatan sudah diakui, uang belum diterima.</li>
+
+
+
+<li>Pendapatan diterima di muka: uang sudah diterima, pesanan belum diserahkan. Pos ini adalah liabilitas.</li>
+
+
+
+<li>Beban terutang: beban sudah terjadi, belum dibayar.</li>
+
+
+
+<li>Biaya dibayar di muka: uang sudah dibayar, manfaat belum terpakai.</li>
+
+
+
+<li>Penyusutan: alokasi biaya aset tetap selama umur manfaatnya.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Rumus yang digunakan:</p>
+
+
+
+<ol class="wp-block-list">
+<li>Hasil dasar kas = Kas diterima &#8211; Kas dibayar</li>
+
+
+
+<li>Laba akrual = Pendapatan periode berjalan &#8211; Beban periode berjalan</li>
+
+
+
+<li>Sewa per bulan = Sewa setahun : 12</li>
+
+
+
+<li>Penyusutan per bulan = Harga perolehan : Umur manfaat dalam bulan</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">[Sisipkan Gambar: garis waktu pesanan, pembayaran, dan pengakuan pendapatan]</p>
+
+
+
+<h2 class="wp-block-heading">Contoh Kasus dan Simulasi Perhitungan</h2>
+
+
+
+<p class="wp-block-paragraph">Dapur Melati adalah usaha katering fiktif milik perorangan. Berikut kejadian pada Juni 2026.</p>
+
+
+
+<ol class="wp-block-list">
+<li>Pesanan Juni senilai Rp15.000.000 selesai dan dibayar tunai.</li>
+
+
+
+<li>Pesanan Juni senilai Rp5.000.000 selesai, dibayar Juli.</li>
+
+
+
+<li>Uang muka acara Juli Rp4.000.000 diterima.</li>
+
+
+
+<li>Piutang pesanan Mei Rp3.000.000 dilunasi.</li>
+
+
+
+<li>Bahan Rp8.000.000 dibeli tunai dan habis dipakai.</li>
+
+
+
+<li>Listrik Juni Rp600.000 akan dibayar Juli.</li>
+
+
+
+<li>Listrik Mei Rp500.000 dibayar pada Juni.</li>
+
+
+
+<li>Sewa dapur Juni 2026 sampai Mei 2027 dibayar Rp12.000.000.</li>
+
+
+
+<li>Oven Rp6.000.000 dibeli tunai dan dipakai sejak 1 Juni, umur 4 tahun, tanpa nilai residu.</li>
+
+
+
+<li>Gaji Juni Rp3.000.000 dibayar.</li>
+</ol>
+
+
+
+<h3 class="wp-block-heading">Perbandingan Hasil</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Transaksi</th><th>Dasar kas (Rp)</th><th>Dasar akrual (Rp)</th></tr></thead><tbody><tr><td>Pesanan dibayar tunai</td><td>15.000.000</td><td>15.000.000</td></tr><tr><td>Pesanan dibayar Juli</td><td>0</td><td>5.000.000</td></tr><tr><td>Uang muka acara Juli</td><td>4.000.000</td><td>0</td></tr><tr><td>Pelunasan piutang Mei</td><td>3.000.000</td><td>0</td></tr><tr><td>Bahan</td><td>(8.000.000)</td><td>(8.000.000)</td></tr><tr><td>Listrik Juni</td><td>0</td><td>(600.000)</td></tr><tr><td>Listrik Mei</td><td>(500.000)</td><td>0</td></tr><tr><td>Sewa</td><td>(12.000.000)</td><td>(1.000.000)</td></tr><tr><td>Oven atau penyusutan</td><td>(6.000.000)</td><td>(125.000)</td></tr><tr><td>Gaji</td><td>(3.000.000)</td><td>(3.000.000)</td></tr><tr><td>Hasil</td><td>(7.500.000)</td><td>7.275.000</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Dasar kas menunjukkan defisit Rp7.500.000. Dasar akrual menunjukkan laba Rp7.275.000, sebelum pajak.</p>
+
+
+
+<p class="wp-block-paragraph">Kedua angka menjawab pertanyaan berbeda. Defisit kas menunjukkan uang berkurang, sedangkan laba menunjukkan hasil kegiatan Juni.</p>
+
+
+
+<h3 class="wp-block-heading">Rekonsiliasi Kedua Angka</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Penjelasan</th><th>Jumlah (Rp)</th></tr></thead><tbody><tr><td>Hasil dasar kas</td><td>(7.500.000)</td></tr><tr><td>Tambah piutang baru</td><td>5.000.000</td></tr><tr><td>Kurangi pelunasan piutang lama</td><td>(3.000.000)</td></tr><tr><td>Kurangi uang muka</td><td>(4.000.000)</td></tr><tr><td>Tambah sewa belum terpakai</td><td>11.000.000</td></tr><tr><td>Tambah pembelian oven</td><td>6.000.000</td></tr><tr><td>Kurangi penyusutan</td><td>(125.000)</td></tr><tr><td>Kurangi listrik Juni terutang</td><td>(600.000)</td></tr><tr><td>Tambah pembayaran listrik Mei</td><td>500.000</td></tr><tr><td>Laba dasar akrual</td><td>7.275.000</td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Jurnal Penyesuaian yang Perlu Dipahami</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Akun debit</th><th>Akun kredit</th><th>Jumlah (Rp)</th></tr></thead><tbody><tr><td>Piutang usaha</td><td>Pendapatan katering</td><td>5.000.000</td></tr><tr><td>Beban listrik</td><td>Utang beban</td><td>600.000</td></tr><tr><td>Beban sewa</td><td>Sewa dibayar di muka</td><td>1.000.000</td></tr><tr><td>Beban penyusutan</td><td>Akumulasi penyusutan</td><td>125.000</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Uang muka dicatat sebagai pendapatan diterima di muka saat diterima. Setelah pesanan Juli diserahkan, pindahkan nilainya ke pendapatan.</p>
+
+
+
+<h2 class="wp-block-heading">Tips Praktis dan Kesalahan Umum</h2>
+
+
+
+<ul class="wp-block-list">
+<li>Catat tanggal penyerahan pesanan, bukan hanya tanggal pembayaran.</li>
+
+
+
+<li>Buat daftar piutang dan uang muka per pelanggan.</li>
+
+
+
+<li>Kumpulkan tagihan yang belum dibayar pada akhir bulan.</li>
+
+
+
+<li>Jangan mengakui uang muka sebagai pendapatan.</li>
+
+
+
+<li>Jangan mencatat pelunasan piutang sebagai penjualan kedua.</li>
+
+
+
+<li>Jangan mengabaikan saldo kas karena laporan menunjukkan laba.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">Cara Beralih dari Catatan Kas</h3>
+
+
+
+<p class="wp-block-paragraph">Tentukan tanggal mulai, misalnya awal bulan. Hitung saldo piutang, utang, stok, uang muka, biaya dibayar di muka, dan aset tetap.</p>
+
+
+
+<p class="wp-block-paragraph">Masukkan saldo tersebut sebagai saldo awal. Setelah itu, catat transaksi baru menurut kejadiannya.</p>
+
+
+
+<p class="wp-block-paragraph">Pada akhir bulan, lakukan penyesuaian dan cocokkan kas. Anda tidak perlu membuang buku kas yang sudah berjalan.</p>
+
+
+
+<p class="wp-block-paragraph">Simpan perhitungan saldo awal beserta buktinya. Kesalahan pada tahap ini akan terbawa ke periode berikutnya.</p>
+
+
+
+<h2 class="wp-block-heading">FAQ</h2>
+
+
+
+<h3 class="wp-block-heading">Apakah dasar akrual dan pajak selalu sama?</h3>
+
+
+
+<p class="wp-block-paragraph">Tidak. Pelaporan keuangan dan perhitungan pajak memiliki aturan masing-masing. Periksa ketentuan pajak yang berlaku bagi Anda.</p>
+
+
+
+<h3 class="wp-block-heading">Bolehkah usaha hanya memakai buku kas?</h3>
+
+
+
+<p class="wp-block-paragraph">Untuk pengendalian uang, buku kas berguna. Laporan menurut SAK EMKM memerlukan dasar akrual.</p>
+
+
+
+<h3 class="wp-block-heading">Apakah penjualan tunai berbeda pada kedua dasar?</h3>
+
+
+
+<p class="wp-block-paragraph">Jika barang diserahkan dan dibayar pada periode yang sama, periode pengakuannya sama.</p>
+
+
+
+<h2 class="wp-block-heading">Kesimpulan</h2>
+
+
+
+<p class="wp-block-paragraph">Gunakan akrual untuk mengukur hasil usaha dan catatan kas untuk mengawasi uang. Cocokkan keduanya setiap akhir periode.</p>
+
+
+
+<p class="wp-block-paragraph">Transaksi mana yang sulit Anda tentukan periodenya? Tulis di komentar. Baca juga panduan laporan arus kas sederhana.</p>
+
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/dasar-akrual-dan-dasar-kas-beda-dan-contohnya/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Mencatat Keuangan Toko Online: Dari Marketplace ke Pembukuan</title>
+		<link>https://catatku.github.io/mencatat-keuangan-toko-online-dari-marketplace-ke-pembukuan/</link>
+					<comments>https://catatku.github.io/mencatat-keuangan-toko-online-dari-marketplace-ke-pembukuan/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Mon, 09 Nov 2026 01:30:42 +0000</pubDate>
+				<category><![CDATA[Akuntansi UMKM]]></category>
+		<category><![CDATA[biaya admin]]></category>
+		<category><![CDATA[marketplace]]></category>
+		<category><![CDATA[pembukuan]]></category>
+		<category><![CDATA[rekonsiliasi]]></category>
+		<category><![CDATA[toko online]]></category>
+		<category><![CDATA[UMKM]]></category>
+		<guid isPermaLink="false">http://localhost/akuntansikita/wordpress-7.0.4-id_ID/?p=178</guid>
+
+					<description><![CDATA[Cara mencocokkan saldo marketplace dengan penjualan, biaya admin, dan ongkos kirim, lalu mengubahnya menjadi laporan laba rugi.]]></description>
+										<content:encoded><![CDATA[
+<style>
+.ckp{line-height:1.7;color:#111827}
+.ckp h2{font-size:1.25rem;margin:26px 0 10px;color:#2d3b4a!important}
+.ckp p{margin:0 0 12px}
+.ckp ul,.ckp ol{padding-left:22px;margin:0 0 12px}
+.ckp li{margin:0 0 6px}
+.ckp .hi{background:#ecf7f2!important;border-radius:10px;padding:12px 14px;margin:14px 0;color:#111827!important}
+.ckp .tw{overflow-x:auto;margin:14px 0}
+.ckp table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:420px;margin:0}
+.ckp th{background:#0f766e!important;color:#ffffff!important;text-align:left;padding:8px 10px;border:0}
+.ckp td{padding:8px 10px;border:0;border-bottom:1px solid #e5e7eb;background:#ffffff!important;color:#111827!important}
+.ckp .mu{color:#6b7280!important;font-size:.86rem}
+</style>
+<div class="ckp">
+<p>Saldo yang cair dari marketplace lebih kecil daripada total penjualan, karena platform memotong biaya sebelum dana dikirim. Jika saldo itu dianggap sebagai penjualan, laba toko terlihat lebih besar daripada kenyataan.</p>
+<h2>Pisahkan penjualan, potongan, dan dana cair</h2>
+<p>Contoh satu bulan. Angka biaya di sini hanya ilustrasi, karena tarif dan jenis potongan berbeda antarplatform dan bisa berubah. Lihat rincian di laporan penghasilan pada aplikasi penjual.</p>
+<div class="tw"><table><tr><th>Komponen</th><th>Jumlah</th><th>Dicatat sebagai</th></tr>
+<tr><td>Penjualan (harga produk)</td><td>Rp5.000.000</td><td>Pendapatan</td></tr>
+<tr><td>Biaya admin 8%</td><td>Rp400.000</td><td>Beban</td></tr>
+<tr><td>Biaya layanan &amp; program ongkir</td><td>Rp150.000</td><td>Beban</td></tr>
+<tr><td>Voucher yang ditanggung penjual</td><td>Rp100.000</td><td>Beban promosi</td></tr>
+<tr><td><b>Dana cair ke saldo</b></td><td><b>Rp4.350.000</b></td><td>Penambah kas</td></tr></table></div>
+<p>Dana cair = 5.000.000 &#8722; 400.000 &#8722; 150.000 &#8722; 100.000 = Rp4.350.000.</p>
+<h2>Ongkos kirim</h2>
+<p>Ongkos kirim yang dibayar pembeli diteruskan ke kurir, jadi bukan pendapatan toko. Ongkos kirim yang ditanggung toko, misalnya gratis ongkir, dicatat sebagai beban.</p>
+<h2>Dari catatan ke laba rugi</h2>
+<p>Tambahkan harga pokok barang yang terjual, pada contoh ini Rp3.000.000.</p>
+<div class="tw"><table><tr><th>Laporan laba rugi</th><th>Jumlah</th></tr>
+<tr><td>Penjualan</td><td>Rp5.000.000</td></tr>
+<tr><td>Harga pokok penjualan</td><td>Rp3.000.000</td></tr>
+<tr><td><b>Laba kotor</b></td><td><b>Rp2.000.000</b></td></tr>
+<tr><td>Biaya admin, biaya layanan, dan voucher</td><td>Rp650.000</td></tr>
+<tr><td><b>Laba bersih</b></td><td><b>Rp1.350.000</b></td></tr></table></div>
+<h2>Cocokkan saldo setiap minggu</h2>
+<p>Bandingkan total dana cair di laporan platform dengan uang yang masuk ke rekening. Selisih biasanya berasal dari pesanan yang belum selesai, pengembalian dana, atau denda. Catat sumber selisih itu, jangan dibiarkan tanpa keterangan.</p>
+</div>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/mencatat-keuangan-toko-online-dari-marketplace-ke-pembukuan/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>grafik &#8211; CatatKu</title>
+	<atom:link href="https://catatku.github.io/tag/grafik/feed/" rel="self" type="application/rss+xml" />
+	<link>https://catatku.github.io/</link>
+	<description>Akuntansi Dalam Praktik</description>
+	<lastBuildDate>Sun, 13 Dec 2026 10:30:49 +0000</lastBuildDate>
+	<language>id</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://catatku.github.io/wp-content/uploads/2026/11/6305225820229800938-removebg-preview.png</url>
+	<title>grafik &#8211; CatatKu</title>
+	<link>https://catatku.github.io/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Dashboard Keuangan Sederhana di Excel untuk UMKM</title>
+		<link>https://catatku.github.io/dashboard-keuangan-sederhana-di-excel-untuk-umkm/</link>
+					<comments>https://catatku.github.io/dashboard-keuangan-sederhana-di-excel-untuk-umkm/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 10:30:49 +0000</pubDate>
+				<category><![CDATA[Tips & Trik]]></category>
+		<category><![CDATA[dashboard keuangan]]></category>
+		<category><![CDATA[Excel]]></category>
+		<category><![CDATA[grafik]]></category>
+		<category><![CDATA[laporan bulanan]]></category>
+		<category><![CDATA[UMKM]]></category>
+		<guid isPermaLink="false">https://catatku.github.io/?p=416</guid>
+
+					<description><![CDATA[Langkah membuat dashboard keuangan sederhana di Excel: tabel sumber, rumus ringkasan, grafik, dan format yang mudah dibaca pemilik usaha.]]></description>
+										<content:encoded><![CDATA[
+
+<p class="wp-block-paragraph">Laporan keuangan penuh angka, tetapi pemilik usaha ingin tahu hal sederhana: apakah bulan ini lebih baik daripada bulan lalu, dan di mana uang paling banyak keluar?</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Dashboard keuangan</strong> menjawab pertanyaan itu dalam satu halaman. Artikel ini menunjukkan cara membuatnya di Excel dengan tabel sumber, rumus ringkasan, dan grafik sederhana.</p>
+
+
+
+<h2 class="wp-block-heading">Pengertian dan Konsep Dasar</h2>
+
+
+
+<p class="wp-block-paragraph">Dashboard adalah halaman ringkasan yang menampilkan angka dan grafik terpenting agar keputusan lebih cepat. Ia tidak menggantikan laporan keuangan, tetapi membantu membacanya.</p>
+
+
+
+<p class="wp-block-paragraph">Dashboard yang baik memiliki tiga ciri:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Fokus:</strong> hanya menampilkan indikator yang mendukung keputusan.</li>
+
+
+
+<li><strong>Jelas:</strong> judul, satuan, dan periode mudah dibaca.</li>
+
+
+
+<li><strong>Terhubung:</strong> angkanya otomatis berasal dari data sumber.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Angka dashboard harus berasal dari pencatatan yang benar menurut SAK EMKM atau kebijakan yang Anda pakai. Dashboard yang indah dengan data keliru tetap menyesatkan.</p>
+
+
+
+<p class="wp-block-paragraph">Mulailah sederhana. Satu halaman dengan empat angka dan dua grafik sudah sangat berguna.</p>
+
+
+
+<h2 class="wp-block-heading">Komponen dan Rumus Penting</h2>
+
+
+
+<p class="wp-block-paragraph">Komponen dashboard:</p>
+
+
+
+<ol class="wp-block-list">
+<li>Tabel data sumber bulanan.</li>
+
+
+
+<li>Kartu angka (pendapatan, beban, laba, margin).</li>
+
+
+
+<li>Grafik tren.</li>
+
+
+
+<li>Grafik komposisi biaya.</li>
+
+
+
+<li>Catatan interpretasi.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Rumus yang umum:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Laba</strong> = Pendapatan − Beban</li>
+
+
+
+<li><strong>Margin laba</strong> = Laba ÷ Pendapatan × 100%</li>
+
+
+
+<li><strong>Pertumbuhan</strong> = (Bulan ini − Bulan lalu) ÷ Bulan lalu × 100%</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Di Excel, gunakan SUM, SUMIFS, dan IF. Hindari menulis angka langsung pada kartu; selalu rujuk sel sumber.</p>
+
+
+
+<h2 class="wp-block-heading">Contoh Kasus: Kedai Mie Pelangi</h2>
+
+
+
+<p class="wp-block-paragraph">Kedai Pelangi merekap enam bulan pertama tahun operasional (angka dalam juta rupiah).</p>
+
+
+
+<h3 class="wp-block-heading">Tabel Sumber</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Bulan</th><th class="has-text-align-right" data-align="right">Pendapatan</th><th class="has-text-align-right" data-align="right">Beban</th><th class="has-text-align-right" data-align="right">Laba</th><th class="has-text-align-right" data-align="right">Margin Laba</th></tr></thead><tbody><tr><td>Januari</td><td class="has-text-align-right" data-align="right">40</td><td class="has-text-align-right" data-align="right">32</td><td class="has-text-align-right" data-align="right">8</td><td class="has-text-align-right" data-align="right">20,0%</td></tr><tr><td>Februari</td><td class="has-text-align-right" data-align="right">45</td><td class="has-text-align-right" data-align="right">35</td><td class="has-text-align-right" data-align="right">10</td><td class="has-text-align-right" data-align="right">22,2%</td></tr><tr><td>Maret</td><td class="has-text-align-right" data-align="right">42</td><td class="has-text-align-right" data-align="right">34</td><td class="has-text-align-right" data-align="right">8</td><td class="has-text-align-right" data-align="right">19,0%</td></tr><tr><td>April</td><td class="has-text-align-right" data-align="right">50</td><td class="has-text-align-right" data-align="right">38</td><td class="has-text-align-right" data-align="right">12</td><td class="has-text-align-right" data-align="right">24,0%</td></tr><tr><td>Mei</td><td class="has-text-align-right" data-align="right">55</td><td class="has-text-align-right" data-align="right">41</td><td class="has-text-align-right" data-align="right">14</td><td class="has-text-align-right" data-align="right">25,5%</td></tr><tr><td>Juni</td><td class="has-text-align-right" data-align="right">60</td><td class="has-text-align-right" data-align="right">44</td><td class="has-text-align-right" data-align="right">16</td><td class="has-text-align-right" data-align="right">26,7%</td></tr><tr><td><strong>Total</strong></td><td class="has-text-align-right" data-align="right"><strong>292</strong></td><td class="has-text-align-right" data-align="right"><strong>224</strong></td><td class="has-text-align-right" data-align="right"><strong>68</strong></td><td class="has-text-align-right" data-align="right"><strong>23,3%</strong></td></tr></tbody></table></figure>
+
+
+
+<h3 class="wp-block-heading">Kartu Angka</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Indikator</th><th class="has-text-align-right" data-align="right">Nilai</th><th>Perhitungan</th></tr></thead><tbody><tr><td>Total pendapatan</td><td class="has-text-align-right" data-align="right">Rp292 juta</td><td><code>=SUM(B2:B7)</code></td></tr><tr><td>Total beban</td><td class="has-text-align-right" data-align="right">Rp224 juta</td><td><code>=SUM(C2:C7)</code></td></tr><tr><td>Total laba</td><td class="has-text-align-right" data-align="right">Rp68 juta</td><td><code>=B8-C8</code></td></tr><tr><td>Margin laba</td><td class="has-text-align-right" data-align="right">23,3%</td><td><code>=D8/B8</code></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Margin 23,3% berasal dari 68 ÷ 292. Angka ini lebih informatif bila dibandingkan dengan bulan-bulan sebelumnya.</p>
+
+
+
+<h3 class="wp-block-heading">Menghitung Pertumbuhan</h3>
+
+
+
+<p class="wp-block-paragraph">Pertumbuhan Juni terhadap Mei = (60 − 55) ÷ 55 = 9,1%. Rumus Excel: <code>=(B7-B6)/B6</code>.</p>
+
+
+
+<p class="wp-block-paragraph">Pertumbuhan Maret terhadap Februari = (42 − 45) ÷ 45 = −6,7%. Penurunan ini patut dicari penyebabnya, misalnya hari libur atau biaya naik.</p>
+
+
+
+<p class="wp-block-paragraph">[Sisipkan Gambar: dashboard dengan empat kartu angka di atas, grafik garis tren di kiri, dan grafik batang biaya di kanan]</p>
+
+
+
+<h3 class="wp-block-heading">Langkah Membuat Dashboard</h3>
+
+
+
+<h3 class="wp-block-heading">Siapkan Data Sumber</h3>
+
+
+
+<p class="wp-block-paragraph">Susun data dalam bentuk tabel dengan satu baris per bulan atau transaksi. Gunakan Ctrl + T agar rentang otomatis mengikuti data baru.</p>
+
+
+
+<p class="wp-block-paragraph">Beri nama lembar <code>Data</code> dan lembar tampilan <code>Dashboard</code>. Pisahkan agar data tidak tertimpa.</p>
+
+
+
+<h3 class="wp-block-heading">Buat Kartu Angka</h3>
+
+
+
+<p class="wp-block-paragraph">Pada lembar Dashboard, buat kotak besar untuk setiap indikator. Isi dengan rumus yang merujuk ke lembar Data.</p>
+
+
+
+<p class="wp-block-paragraph">Format angka dengan pemisah ribuan dan sesuaikan satuan, misalnya jutaan rupiah, agar mudah dibaca.</p>
+
+
+
+<h3 class="wp-block-heading">Tambahkan Grafik Tren</h3>
+
+
+
+<p class="wp-block-paragraph">Pilih kolom bulan, pendapatan, dan laba, lalu sisipkan grafik garis. Hapus garis kisi berlebihan, beri judul jelas, dan tampilkan label hanya bila perlu.</p>
+
+
+
+<p class="wp-block-paragraph">Grafik garis cocok untuk menunjukkan perubahan dari waktu ke waktu.</p>
+
+
+
+<h3 class="wp-block-heading">Tambahkan Grafik Komposisi</h3>
+
+
+
+<p class="wp-block-paragraph">Untuk melihat ke mana uang keluar, buat grafik batang dari kategori beban, misalnya bahan baku, gaji, sewa, dan listrik.</p>
+
+
+
+<p class="wp-block-paragraph">Hindari grafik lingkaran dengan terlalu banyak potongan. Batang urut dari terbesar lebih mudah dibandingkan.</p>
+
+
+
+<h3 class="wp-block-heading">Tambahkan Pemilih Bulan</h3>
+
+
+
+<p class="wp-block-paragraph">Gunakan validasi data untuk membuat dropdown bulan. Rumus seperti <code>=SUMIFS(Data!B:B;Data!A:A;$B$1)</code> membuat kartu angka berubah sesuai bulan yang dipilih.</p>
+
+
+
+<p class="wp-block-paragraph">Uji dengan beberapa bulan untuk memastikan hasilnya benar.</p>
+
+
+
+<h3 class="wp-block-heading">Memilih Indikator yang Tepat</h3>
+
+
+
+<p class="wp-block-paragraph">Jangan menampilkan semua hal. Pilih indikator yang menjawab keputusan Anda.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Pertanyaan Pemilik</th><th>Indikator</th></tr></thead><tbody><tr><td>Apakah usaha untung?</td><td>Laba dan margin</td></tr><tr><td>Apakah penjualan naik?</td><td>Pendapatan dan pertumbuhan</td></tr><tr><td>Apakah kas aman?</td><td>Saldo kas dan piutang</td></tr><tr><td>Apakah biaya terkendali?</td><td>Beban per kategori</td></tr><tr><td>Apakah stok berlebih?</td><td>Nilai persediaan</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Mulai dari empat indikator. Tambah lagi hanya bila benar-benar dipakai.</p>
+
+
+
+<h3 class="wp-block-heading">Prinsip Desain yang Mudah Dibaca</h3>
+
+
+
+<p class="wp-block-paragraph">Beberapa panduan sederhana:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Letakkan angka terpenting di kiri atas.</li>
+
+
+
+<li>Gunakan sedikit warna dan konsisten.</li>
+
+
+
+<li>Beri satuan dan periode pada setiap angka.</li>
+
+
+
+<li>Gunakan warna merah hanya untuk hal yang perlu perhatian.</li>
+
+
+
+<li>Sisakan ruang kosong agar tidak sesak.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Dashboard yang rapi mengurangi kesalahan membaca. Pemilik yang sibuk dapat memahami kondisi dalam hitungan detik.</p>
+
+
+
+<h3 class="wp-block-heading">Menjaga Akurasi</h3>
+
+
+
+<p class="wp-block-paragraph">Periksa dashboard setiap kali diperbarui:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Cocokkan total dengan laporan laba rugi.</li>
+
+
+
+<li>Pastikan semua baris data masuk rentang.</li>
+
+
+
+<li>Periksa rumus yang tertimpa angka.</li>
+
+
+
+<li>Tandai tanggal pembaruan terakhir.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Bila dashboard dipakai bersama tim, lindungi sel rumus dan simpan salinan cadangan.</p>
+
+
+
+<h3 class="wp-block-heading">Dari Angka ke Keputusan</h3>
+
+
+
+<p class="wp-block-paragraph">Dashboard bernilai bila memicu tindakan. Contohnya, margin turun pada Maret menjadi alasan memeriksa harga bahan atau promosi yang terlalu besar.</p>
+
+
+
+<p class="wp-block-paragraph">Tuliskan satu kalimat catatan di bawah dashboard: apa yang terjadi dan apa tindakannya. Catatan ini membantu Anda mengingat konteks saat membuka lagi beberapa bulan kemudian.</p>
+
+
+
+<h3 class="wp-block-heading">Tabel Pertumbuhan Pendapatan</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Bulan</th><th class="has-text-align-right" data-align="right">Pendapatan (juta)</th><th class="has-text-align-right" data-align="right">Pertumbuhan</th></tr></thead><tbody><tr><td>Februari</td><td class="has-text-align-right" data-align="right">45</td><td class="has-text-align-right" data-align="right">12,5%</td></tr><tr><td>Maret</td><td class="has-text-align-right" data-align="right">42</td><td class="has-text-align-right" data-align="right">(6,7%)</td></tr><tr><td>April</td><td class="has-text-align-right" data-align="right">50</td><td class="has-text-align-right" data-align="right">19,0%</td></tr><tr><td>Mei</td><td class="has-text-align-right" data-align="right">55</td><td class="has-text-align-right" data-align="right">10,0%</td></tr><tr><td>Juni</td><td class="has-text-align-right" data-align="right">60</td><td class="has-text-align-right" data-align="right">9,1%</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Rumus pertumbuhan Februari adalah <code>=(B3-B2)/B2</code>, lalu salin ke bawah. Dari tabel ini terlihat bahwa Maret adalah satu-satunya bulan turun, sedangkan margin laba terendah juga terjadi pada Maret.</p>
+
+
+
+<p class="wp-block-paragraph">Dua sinyal yang berjalan bersamaan memperkuat alasan untuk menelusuri penyebab di bulan tersebut.</p>
+
+
+
+<h3 class="wp-block-heading">Format Bersyarat</h3>
+
+
+
+<p class="wp-block-paragraph">Gunakan <strong>Beranda &gt; Format Bersyarat</strong> untuk mewarnai kartu. Misalnya, margin di bawah 20% berwarna oranye dan di atas 25% berwarna hijau.</p>
+
+
+
+<p class="wp-block-paragraph">Tetapkan batas sesuai target usaha Anda. Warna hanya membantu perhatian, bukan pengganti analisis.</p>
+
+
+
+<h3 class="wp-block-heading">Rutinitas Pembaruan Bulanan</h3>
+
+
+
+<p class="wp-block-paragraph">Tetapkan jadwal tetap, misalnya tanggal 5 setiap bulan. Tutup buku bulan sebelumnya, masukkan angka ke lembar Data, lalu periksa kartu dan grafik.</p>
+
+
+
+<p class="wp-block-paragraph">Simpan salinan dashboard bulan itu sebagai PDF. Arsip ini memudahkan perbandingan di akhir tahun.</p>
+
+
+
+<h2 class="wp-block-heading">Tips Praktis dan Kesalahan Umum</h2>
+
+
+
+<p class="wp-block-paragraph">Kesalahan yang sering terjadi:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Memasukkan terlalu banyak grafik.</li>
+
+
+
+<li>Mengetik angka manual pada kartu.</li>
+
+
+
+<li>Tidak mencocokkan dengan laporan resmi.</li>
+
+
+
+<li>Memakai grafik 3D yang menyulitkan pembacaan.</li>
+
+
+
+<li>Tidak memperbarui rutin.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Tips praktisnya:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Mulai dari empat angka.</li>
+
+
+
+<li>Hubungkan semua kartu ke data sumber.</li>
+
+
+
+<li>Perbarui di tanggal yang sama tiap bulan.</li>
+
+
+
+<li>Minta masukan pembaca dashboard.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">FAQ: Pertanyaan Sering Diajukan</h2>
+
+
+
+<h3 class="wp-block-heading">Apakah perlu aplikasi khusus?</h3>
+
+
+
+<p class="wp-block-paragraph">Tidak. Excel atau spreadsheet lain cukup untuk usaha kecil. Pertimbangkan aplikasi khusus bila data sangat besar atau perlu banyak pengguna.</p>
+
+
+
+<h3 class="wp-block-heading">Berapa sering dashboard diperbarui?</h3>
+
+
+
+<p class="wp-block-paragraph">Bulanan cukup untuk banyak UMKM. Usaha dengan transaksi harian mungkin memerlukan pembaruan mingguan.</p>
+
+
+
+<h3 class="wp-block-heading">Apakah dashboard boleh dibagikan ke pihak lain?</h3>
+
+
+
+<p class="wp-block-paragraph">Boleh bila Anda menghapus data sensitif dan mengatur akses. Bagikan versi ringkas, bukan berkas dengan seluruh data sumber.</p>
+
+
+
+<h2 class="wp-block-heading">Kesimpulan</h2>
+
+
+
+<p class="wp-block-paragraph">Dashboard keuangan sederhana membantu pemilik membaca kondisi usaha dengan cepat. Mulai dari data sumber yang rapi, empat angka utama, dan dua grafik yang jelas.</p>
+
+
+
+<p class="wp-block-paragraph">Baca juga <a href="/pivottable-excel-rekap-penjualan/">PivotTable untuk Rekap Penjualan</a>. Indikator apa yang paling ingin Anda pantau? Tulis di kolom komentar.</p>
+
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/dashboard-keuangan-sederhana-di-excel-untuk-umkm/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

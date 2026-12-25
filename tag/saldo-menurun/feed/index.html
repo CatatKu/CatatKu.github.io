@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>saldo menurun &#8211; CatatKu</title>
+	<atom:link href="https://catatku.github.io/tag/saldo-menurun/feed/" rel="self" type="application/rss+xml" />
+	<link>https://catatku.github.io/</link>
+	<description>Akuntansi Dalam Praktik</description>
+	<lastBuildDate>Tue, 08 Dec 2026 22:59:30 +0000</lastBuildDate>
+	<language>id</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.2</generator>
+
+<image>
+	<url>https://catatku.github.io/wp-content/uploads/2026/11/6305225820229800938-removebg-preview.png</url>
+	<title>saldo menurun &#8211; CatatKu</title>
+	<link>https://catatku.github.io/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Cara Menghitung Penyusutan Aset dengan Rumus Excel</title>
+		<link>https://catatku.github.io/cara-menghitung-penyusutan-aset-dengan-rumus-excel/</link>
+					<comments>https://catatku.github.io/cara-menghitung-penyusutan-aset-dengan-rumus-excel/#respond</comments>
+		
+		<dc:creator><![CDATA[Kelompok 5]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 22:58:55 +0000</pubDate>
+				<category><![CDATA[Tips & Trik]]></category>
+		<category><![CDATA[aset tetap]]></category>
+		<category><![CDATA[Excel]]></category>
+		<category><![CDATA[menghitung penyusutan]]></category>
+		<category><![CDATA[saldo menurun]]></category>
+		<category><![CDATA[SLN]]></category>
+		<guid isPermaLink="false">http://localhost/akuntansikita/wordpress-7.0.4-id_ID/?p=305</guid>
+
+					<description><![CDATA[Cara menghitung penyusutan aset dengan Excel memakai SLN dan DDB, lengkap dengan catatan SAK EMKM, jurnal, dan contoh.]]></description>
+										<content:encoded><![CDATA[
+
+<p class="wp-block-paragraph">Mesin yang dibeli hari ini akan dipakai bertahun-tahun. Jika seluruh harganya langsung dibebankan, laba satu periode bisa terlihat terlalu rendah.</p>
+
+
+
+<p class="wp-block-paragraph">Anda dapat <strong>menghitung penyusutan</strong> dengan cepat di Excel. Artikel ini membahas metode garis lurus, saldo menurun ganda, catatan SAK EMKM, dan jurnalnya.</p>
+
+
+
+<h2 class="wp-block-heading">Pengertian dan Konsep Dasar</h2>
+
+
+
+<p class="wp-block-paragraph">Penyusutan adalah alokasi sistematis biaya aset tetap selama masa manfaatnya. Contoh asetnya mesin, kendaraan usaha, komputer, dan perabot.</p>
+
+
+
+<p class="wp-block-paragraph">Penyusutan bukan penurunan harga pasar setiap bulan. Ia juga tidak otomatis menyisihkan uang untuk membeli aset baru.</p>
+
+
+
+<p class="wp-block-paragraph">Tanah umumnya tidak disusutkan. Aset mulai disusutkan ketika tersedia untuk digunakan.</p>
+
+
+
+<p class="wp-block-paragraph">SAK EMKM memberi pendekatan sederhana. Entitas dapat memakai metode garis lurus atau saldo menurun <strong>tanpa memperhitungkan nilai residu</strong>. Entitas yang memakai SAK Indonesia atau SAK EP mengikuti ketentuan masing-masing, termasuk pertimbangan nilai residu.</p>
+
+
+
+<p class="wp-block-paragraph">Aturan penyusutan fiskal untuk pajak juga dapat berbeda dari akuntansi.</p>
+
+
+
+<h2 class="wp-block-heading">Komponen dan Rumus Penting</h2>
+
+
+
+<p class="wp-block-paragraph">Data yang dibutuhkan:</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Biaya perolehan:</strong> harga beli ditambah biaya agar aset siap dipakai.</li>
+
+
+
+<li><strong>Masa manfaat:</strong> perkiraan periode penggunaan.</li>
+
+
+
+<li><strong>Nilai residu:</strong> taksiran nilai akhir, bila standar yang dipakai mempertimbangkannya.</li>
+
+
+
+<li><strong>Metode:</strong> pola pembebanan.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Rumus manual:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Garis lurus dengan residu</strong> = (Biaya − Residu) ÷ Masa manfaat</li>
+
+
+
+<li><strong>Garis lurus SAK EMKM</strong> = Biaya ÷ Masa manfaat</li>
+
+
+
+<li><strong>Saldo menurun ganda</strong> = Nilai tercatat awal × (2 ÷ Masa manfaat)</li>
+
+
+
+<li><strong>Nilai tercatat</strong> = Biaya − Akumulasi penyusutan</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Rumus Excel:</p>
+
+
+
+<ul class="wp-block-list">
+<li><code>=SLN(biaya;residu;umur)</code></li>
+
+
+
+<li><code>=DDB(biaya;residu;umur;periode)</code></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Gunakan titik koma atau koma sesuai pengaturan perangkat.</p>
+
+
+
+<h2 class="wp-block-heading">Contoh Kasus: Mesin Usaha Laundry</h2>
+
+
+
+<p class="wp-block-paragraph">Laundry Bersih membeli mesin Rp12.000.000 dengan masa manfaat lima tahun.</p>
+
+
+
+<h3 class="wp-block-heading">Garis Lurus: Dua Pendekatan</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Keterangan</th><th class="has-text-align-right" data-align="right">SAK EMKM (Rp)</th><th class="has-text-align-right" data-align="right">Dengan Residu Rp2 Juta (Rp)</th></tr></thead><tbody><tr><td>Dasar disusutkan</td><td class="has-text-align-right" data-align="right">12.000.000</td><td class="has-text-align-right" data-align="right">10.000.000</td></tr><tr><td>Beban per tahun</td><td class="has-text-align-right" data-align="right">2.400.000</td><td class="has-text-align-right" data-align="right">2.000.000</td></tr><tr><td>Beban per bulan</td><td class="has-text-align-right" data-align="right">200.000</td><td class="has-text-align-right" data-align="right">166.667</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Untuk SAK EMKM, rumus Excelnya <code>=SLN(12000000;0;5)</code>. Untuk pendekatan dengan residu, gunakan <code>=SLN(12000000;2000000;5)</code>.</p>
+
+
+
+<p class="wp-block-paragraph">Kolom kedua ditujukan bagi entitas yang standarnya memperhitungkan residu.</p>
+
+
+
+<h3 class="wp-block-heading">Jadwal Garis Lurus SAK EMKM</h3>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Tahun</th><th class="has-text-align-right" data-align="right">Beban (Rp)</th><th class="has-text-align-right" data-align="right">Akumulasi (Rp)</th><th class="has-text-align-right" data-align="right">Nilai Tercatat (Rp)</th></tr></thead><tbody><tr><td>1</td><td class="has-text-align-right" data-align="right">2.400.000</td><td class="has-text-align-right" data-align="right">2.400.000</td><td class="has-text-align-right" data-align="right">9.600.000</td></tr><tr><td>2</td><td class="has-text-align-right" data-align="right">2.400.000</td><td class="has-text-align-right" data-align="right">4.800.000</td><td class="has-text-align-right" data-align="right">7.200.000</td></tr><tr><td>3</td><td class="has-text-align-right" data-align="right">2.400.000</td><td class="has-text-align-right" data-align="right">7.200.000</td><td class="has-text-align-right" data-align="right">4.800.000</td></tr><tr><td>4</td><td class="has-text-align-right" data-align="right">2.400.000</td><td class="has-text-align-right" data-align="right">9.600.000</td><td class="has-text-align-right" data-align="right">2.400.000</td></tr><tr><td>5</td><td class="has-text-align-right" data-align="right">2.400.000</td><td class="has-text-align-right" data-align="right">12.000.000</td><td class="has-text-align-right" data-align="right">0</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Aset yang nilainya nol tetap dicatat selama masih digunakan. Biaya dan akumulasinya dihapus saat aset dilepas.</p>
+
+
+
+<p class="wp-block-paragraph">[Sisipkan Gambar: tangkapan layar lembar Excel dengan kolom tahun, beban, akumulasi, dan nilai tercatat]</p>
+
+
+
+<h3 class="wp-block-heading">Simulasi Fungsi DDB</h3>
+
+
+
+<p class="wp-block-paragraph">Contoh berikut memakai residu Rp2.000.000 untuk menunjukkan cara kerja DDB pada standar yang memperhitungkannya. Tarif gandanya 40%.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Tahun</th><th class="has-text-align-right" data-align="right">Beban (Rp)</th><th class="has-text-align-right" data-align="right">Nilai Tercatat Akhir (Rp)</th></tr></thead><tbody><tr><td>1</td><td class="has-text-align-right" data-align="right">4.800.000</td><td class="has-text-align-right" data-align="right">7.200.000</td></tr><tr><td>2</td><td class="has-text-align-right" data-align="right">2.880.000</td><td class="has-text-align-right" data-align="right">4.320.000</td></tr><tr><td>3</td><td class="has-text-align-right" data-align="right">1.728.000</td><td class="has-text-align-right" data-align="right">2.592.000</td></tr><tr><td>4</td><td class="has-text-align-right" data-align="right">592.000</td><td class="has-text-align-right" data-align="right">2.000.000</td></tr><tr><td>5</td><td class="has-text-align-right" data-align="right">0</td><td class="has-text-align-right" data-align="right">2.000.000</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Pada tahun keempat, beban dibatasi agar nilai tercatat tidak lebih rendah daripada residu.</p>
+
+
+
+<p class="wp-block-paragraph">Jangan memakai tabel residu ini langsung untuk SAK EMKM. Susun jadwal saldo menurun sesuai kebijakan tanpa residu dan tentukan perlakuan sisa pada periode akhir secara konsisten.</p>
+
+
+
+<h3 class="wp-block-heading">Membuat Lembar Kerja Otomatis</h3>
+
+
+
+<p class="wp-block-paragraph">Letakkan biaya di B1, residu di B2, dan umur di B3. Isi nomor tahun mulai A6.</p>
+
+
+
+<p class="wp-block-paragraph">Pada B6, gunakan:</p>
+
+
+
+<p class="wp-block-paragraph"><code>=SLN($B$1;$B$2;$B$3)</code></p>
+
+
+
+<p class="wp-block-paragraph">Pada C6, jumlahkan beban dengan <code>=SUM($B$6:B6)</code>. Pada D6, hitung nilai tercatat dengan <code>=$B$1-C6</code>.</p>
+
+
+
+<p class="wp-block-paragraph">Salin ketiga rumus ke bawah sampai tahun kelima. Tanda dolar menjaga sel masukan tetap sama.</p>
+
+
+
+<h3 class="wp-block-heading">Penyusutan Bulanan dan Jurnal</h3>
+
+
+
+<p class="wp-block-paragraph">Jika mesin tersedia pada awal bulan dan memakai SAK EMKM, beban bulanannya Rp200.000.</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>Akun</th><th class="has-text-align-right" data-align="right">Debit (Rp)</th><th class="has-text-align-right" data-align="right">Kredit (Rp)</th></tr></thead><tbody><tr><td>Beban Penyusutan</td><td class="has-text-align-right" data-align="right">200.000</td><td class="has-text-align-right" data-align="right"></td></tr><tr><td>Akumulasi Penyusutan</td><td class="has-text-align-right" data-align="right"></td><td class="has-text-align-right" data-align="right">200.000</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Tidak ada kas keluar pada jurnal tersebut.</p>
+
+
+
+<p class="wp-block-paragraph">Jika mesin dipakai untuk memproduksi barang, penyusutannya dapat menjadi bagian biaya persediaan. Pada usaha jasa laundry, catat sesuai penggunaan.</p>
+
+
+
+<h3 class="wp-block-heading">Jika Dibeli di Tengah Tahun</h3>
+
+
+
+<p class="wp-block-paragraph">Misalkan mesin tersedia 1 April. Dengan kebijakan bulanan penuh, tahun pertama mencakup sembilan bulan.</p>
+
+
+
+<p class="wp-block-paragraph">Beban = Rp200.000 × 9 = Rp1.800.000. Sisa biaya dialokasikan sampai total masa manfaat 60 bulan.</p>
+
+
+
+<p class="wp-block-paragraph">Dokumentasikan konvensi tanggal pembelian, misalnya aturan untuk aset yang tersedia di pertengahan bulan.</p>
+
+
+
+<h3 class="wp-block-heading">Membuat Daftar Aset</h3>
+
+
+
+<p class="wp-block-paragraph">Catat kode, nama, tanggal siap pakai, biaya, lokasi, metode, dan masa manfaat. Cocokkan daftar dengan aset fisik setidaknya secara berkala.</p>
+
+
+
+<p class="wp-block-paragraph">Perbaikan rutin biasanya menjadi beban. Pengeluaran yang memenuhi kriteria aset perlu dievaluasi tersendiri.</p>
+
+
+
+<p class="wp-block-paragraph">Saat aset dijual atau tidak dipakai lagi, hentikan pencatatannya sesuai standar dan hitung keuntungan atau kerugiannya.</p>
+
+
+
+<h3 class="wp-block-heading">Mengecek Hasil Spreadsheet</h3>
+
+
+
+<p class="wp-block-paragraph">Jumlahkan beban selama umur aset. Pada garis lurus SAK EMKM, totalnya harus Rp12.000.000.</p>
+
+
+
+<p class="wp-block-paragraph">Pastikan tidak ada beban negatif. Periksa umur memakai satuan yang sama dengan periode: lima tahun untuk perhitungan tahunan atau 60 bulan untuk bulanan.</p>
+
+
+
+<h3 class="wp-block-heading">Kapan Estimasi Perlu Ditinjau?</h3>
+
+
+
+<p class="wp-block-paragraph">Masa manfaat adalah perkiraan. Pemakaian yang jauh lebih berat, kerusakan, atau perubahan teknologi dapat membuat perkiraan awal tidak sesuai lagi.</p>
+
+
+
+<p class="wp-block-paragraph">Misalnya, mesin direncanakan untuk satu giliran kerja, lalu dipakai dua giliran setiap hari. Pemilik perlu menilai apakah umur manfaatnya masih wajar.</p>
+
+
+
+<p class="wp-block-paragraph">Untuk perubahan estimasi, perlakuan umumnya berlaku ke periode berjalan dan mendatang, bukan menghapus pencatatan lama. Ikuti ketentuan standar yang diterapkan dan dokumentasikan alasannya.</p>
+
+
+
+<p class="wp-block-paragraph">Buat catatan perawatan untuk setiap aset penting. Isinya tanggal servis, biaya, jenis pekerjaan, dan kondisi sesudahnya.</p>
+
+
+
+<p class="wp-block-paragraph">Data tersebut membantu memutuskan apakah mesin masih layak dipakai atau perlu diganti. Bila mesin sering mati, kehilangan pendapatan juga perlu dipertimbangkan.</p>
+
+
+
+<p class="wp-block-paragraph">Siapkan rencana kas penggantian secara terpisah. Misalnya, menabung Rp200.000 per bulan menghasilkan Rp12.000.000 setelah 60 bulan, tanpa memperhitungkan bunga atau kenaikan harga.</p>
+
+
+
+<p class="wp-block-paragraph">Tabungan itu merupakan keputusan pengelolaan kas, bukan jurnal penyusutan.</p>
+
+
+
+<p class="wp-block-paragraph">Sebelum menutup buku, minta orang lain memeriksa jadwal penyusutan. Cocokkan biaya perolehan dengan faktur, tanggal siap pakai dengan catatan serah terima, dan total akumulasi dengan buku besar.</p>
+
+
+
+<p class="wp-block-paragraph">Pemeriksaan singkat ini mencegah kesalahan input terbawa selama bertahun-tahun ke laporan berikutnya. Simpan juga catatan siapa yang memeriksa dan kapan.</p>
+
+
+
+<h2 class="wp-block-heading">Tips Praktis dan Kesalahan Umum</h2>
+
+
+
+<p class="wp-block-paragraph">Kesalahan yang sering terjadi:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Memasukkan tahun sebagai bulan.</li>
+
+
+
+<li>Mengurangi residu pada kebijakan SAK EMKM.</li>
+
+
+
+<li>Menghitung dari harga pasar baru.</li>
+
+
+
+<li>Terus menyusutkan setelah dasar habis.</li>
+
+
+
+<li>Mencampur aturan akuntansi dan fiskal.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Tips praktisnya:</p>
+
+
+
+<ul class="wp-block-list">
+<li>Pisahkan sel masukan dan rumus.</li>
+
+
+
+<li>Kunci referensi penting.</li>
+
+
+
+<li>Beri nama metode pada lembar.</li>
+
+
+
+<li>Simpan faktur pembelian.</li>
+
+
+
+<li>Tinjau estimasi bila pemakaian berubah.</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">FAQ: Pertanyaan Sering Diajukan</h2>
+
+
+
+<h3 class="wp-block-heading">Apakah penyusutan mengurangi kas?</h3>
+
+
+
+<p class="wp-block-paragraph">Tidak pada saat jurnal dibuat. Kas berkurang ketika membeli aset atau membayar utangnya.</p>
+
+
+
+<h3 class="wp-block-heading">Metode mana yang paling mudah?</h3>
+
+
+
+<p class="wp-block-paragraph">Garis lurus biasanya paling sederhana karena bebannya sama pada periode penuh.</p>
+
+
+
+<h3 class="wp-block-heading">Apakah ponsel pribadi bisa disusutkan oleh usaha?</h3>
+
+
+
+<p class="wp-block-paragraph">Hanya bila memenuhi kriteria aset usaha. Pisahkan kepemilikan dan penggunaan pribadi secara jelas.</p>
+
+
+
+<h2 class="wp-block-heading">Kesimpulan</h2>
+
+
+
+<p class="wp-block-paragraph">Menghitung penyusutan di Excel menjadi mudah bila data dan metodenya benar. Pastikan perlakuan residu sesuai standar yang diterapkan.</p>
+
+
+
+<p class="wp-block-paragraph">Pelajari juga <a href="/pembukuan-excel-sederhana/">Pembukuan Excel Sederhana</a>. Rumus mana yang ingin Anda coba? Tulis di kolom komentar.</p>
+
+]]></content:encoded>
+					
+					<wfw:commentRss>https://catatku.github.io/cara-menghitung-penyusutan-aset-dengan-rumus-excel/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
