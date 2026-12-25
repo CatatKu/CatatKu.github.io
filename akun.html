@@ -1,0 +1,50 @@
+document.getElementById('displayName').innerText = name;
+            document.getElementById('inputName').value = name === 'Pengguna Baru' ? '' : name;
+            document.getElementById('inputEmail').value = email;
+            document.getElementById('inputBusiness').value = business;
+        }
+
+        function saveProfile(e) {
+            e.preventDefault();
+            localStorage.setItem('catatku_name', document.getElementById('inputName').value);
+            localStorage.setItem('catatku_email', document.getElementById('inputEmail').value);
+            localStorage.setItem('catatku_business', document.getElementById('inputBusiness').value);
+            alert('Profil berhasil disimpan di peramban ini!');
+            loadProfile();
+        }
+
+        function showTab(tabName) {
+            document.getElementById('tab-profil').style.display = tabName === 'profil' ? 'block' : 'none';
+            document.getElementById('tab-riwayat').style.display = tabName === 'riwayat' ? 'block' : 'none';
+            
+            document.querySelectorAll('.menu-item').forEach(el => el.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+
+        // Mock Data Riwayat
+        const mockHistory = [
+            { date: '24 Des 2026', type: 'BEP (Titik Impas)', name: 'Kopi Senja', result: '120 Cup/bulan', status: 'Selesai' },
+            { date: '20 Des 2026', type: 'HPP Produk', name: 'Keripik Pisang', result: 'Rp 4.500 / pcs', status: 'Selesai' },
+            { date: '15 Des 2026', type: 'Laba Rugi Sederhana', name: 'Warung Bu Ani', result: 'Laba Rp 1.2jt', status: 'Selesai' }
+        ];
+
+        function loadHistory() {
+            const tbody = document.getElementById('historyTableBody');
+            tbody.innerHTML = mockHistory.map(row => 
+                <tr>
+                    <td>${row.date}</td>
+                    <td>${row.type}</td>
+                    <td>${row.name}</td>
+                    <td><strong>${row.result}</strong></td>
+                    <td><span class="badge">${row.status}</span></td>
+                </tr>
+            ).join('');
+        }
+
+        window.onload = () => {
+            loadProfile();
+            loadHistory();
+        };
+    </script>
+</body>
+</html>
